@@ -4,41 +4,112 @@
   "sport_key": "americanfootball_ncaaf_championship_winner",
   "sport_group": "ncaaf",
   "event_date": "2027-01-26T00:30:00Z",
-  "days_to_resolution": 58,
-  "generated_at": "2026-11-28 20:39:20",
+  "days_to_resolution": 57,
+  "generated_at": "2026-11-29 21:01:23",
   "markets": {
     "outrights": {
       "market_key": "outrights",
       "market_name": "Futures / Winner",
-      "num_books": 4,
+      "num_books": 5,
       "num_nc_books": 3,
-      "num_sharp_books": 0,
-      "num_players": 20,
-      "min_edge_threshold": 2.72,
-      "strong_picks": [],
+      "num_sharp_books": 1,
+      "num_players": 18,
+      "min_edge_threshold": 2.7,
+      "strong_picks": [
+        {
+          "player": "Texas Longhorns",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 800,
+          "decimal_odds": 9.0,
+          "fair_american": 662,
+          "implied_prob": 0.11111,
+          "true_prob": 0.13118,
+          "ev_pct": 18.06,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.56,
+          "analytics": null
+        },
+        {
+          "player": "Liberty Flames",
+          "book": "draftkings",
+          "book_display": "DraftKings",
+          "american_odds": 200000,
+          "decimal_odds": 2001.0,
+          "fair_american": 169558,
+          "implied_prob": 0.0005,
+          "true_prob": 0.00059,
+          "ev_pct": 17.94,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.0,
+          "analytics": null
+        },
+        {
+          "player": "New Mexico Lobos",
+          "book": "betmgm",
+          "book_display": "BetMGM",
+          "american_odds": 200000,
+          "decimal_odds": 2001.0,
+          "fair_american": 169558,
+          "implied_prob": 0.0005,
+          "true_prob": 0.00059,
+          "ev_pct": 17.94,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.0,
+          "analytics": null
+        },
+        {
+          "player": "UTSA Roadrunners",
+          "book": "draftkings",
+          "book_display": "DraftKings",
+          "american_odds": 200000,
+          "decimal_odds": 2001.0,
+          "fair_american": 169558,
+          "implied_prob": 0.0005,
+          "true_prob": 0.00059,
+          "ev_pct": 17.94,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.0,
+          "analytics": null
+        },
+        {
+          "player": "Boise State Broncos",
+          "book": "draftkings",
+          "book_display": "DraftKings",
+          "american_odds": 50000,
+          "decimal_odds": 501.0,
+          "fair_american": 46443,
+          "implied_prob": 0.002,
+          "true_prob": 0.00215,
+          "ev_pct": 7.64,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.0,
+          "analytics": null
+        }
+      ],
       "notable_picks": [],
-      "all_value_count": 0,
+      "all_value_count": 5,
       "odds_table": [
         {
           "player": "Georgia Bulldogs",
-          "true_prob": 0.33395,
-          "fair_american": 199,
+          "true_prob": 0.3651,
+          "fair_american": 174,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 165,
-              "decimal": 2.65,
-              "ev_pct": -11.5
+              "american": 125,
+              "decimal": 2.25,
+              "ev_pct": -17.85
             },
             "draftkings": {
-              "american": 180,
-              "decimal": 2.8,
-              "ev_pct": -6.49
+              "american": 150,
+              "decimal": 2.5,
+              "ev_pct": -8.72
             },
             "betmgm": {
-              "american": 175,
-              "decimal": 2.75,
-              "ev_pct": -8.16
+              "american": 130,
+              "decimal": 2.3,
+              "ev_pct": -16.03
             }
           },
           "best_book": "draftkings",
@@ -46,298 +117,73 @@
         },
         {
           "player": "Notre Dame Fighting Irish",
-          "true_prob": 0.17903,
-          "fair_american": 459,
+          "true_prob": 0.19811,
+          "fair_american": 405,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 390,
-              "decimal": 4.9,
-              "ev_pct": -12.27
+              "american": 350,
+              "decimal": 4.5,
+              "ev_pct": -10.85
             },
             "draftkings": {
-              "american": 390,
-              "decimal": 4.9,
-              "ev_pct": -12.27
+              "american": 350,
+              "decimal": 4.5,
+              "ev_pct": -10.85
             },
             "betmgm": {
-              "american": 375,
-              "decimal": 4.75,
-              "ev_pct": -14.96
+              "american": 250,
+              "decimal": 3.5,
+              "ev_pct": -30.66
             }
           },
           "best_book": "fanduel",
           "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Alabama Crimson Tide",
-          "true_prob": 0.11568,
-          "fair_american": 764,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 600,
-              "decimal": 7.0,
-              "ev_pct": -19.02
-            },
-            "draftkings": {
-              "american": 650,
-              "decimal": 7.5,
-              "ev_pct": -13.24
-            },
-            "betmgm": {
-              "american": 650,
-              "decimal": 7.5,
-              "ev_pct": -13.24
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
         },
         {
           "player": "Texas Longhorns",
-          "true_prob": 0.11235,
-          "fair_american": 790,
+          "true_prob": 0.13118,
+          "fair_american": 662,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 650,
-              "decimal": 7.5,
-              "ev_pct": -15.74
+              "american": 800,
+              "decimal": 9.0,
+              "ev_pct": 18.06
             },
             "draftkings": {
-              "american": 680,
-              "decimal": 7.8,
-              "ev_pct": -12.37
+              "american": 600,
+              "decimal": 7.0,
+              "ev_pct": -8.17
             },
             "betmgm": {
-              "american": 650,
-              "decimal": 7.5,
-              "ev_pct": -15.74
+              "american": 500,
+              "decimal": 6.0,
+              "ev_pct": -21.29
             }
           },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
           "player": "Miami Hurricanes",
-          "true_prob": 0.07087,
-          "fair_american": 1311,
+          "true_prob": 0.0757,
+          "fair_american": 1221,
           "analytics": null,
           "books": {
             "fanduel": {
+              "american": 900,
+              "decimal": 10.0,
+              "ev_pct": -24.3
+            },
+            "draftkings": {
               "american": 1000,
               "decimal": 11.0,
-              "ev_pct": -22.05
-            },
-            "draftkings": {
-              "american": 1100,
-              "decimal": 12.0,
-              "ev_pct": -14.96
+              "ev_pct": -16.73
             },
             "betmgm": {
-              "american": 1000,
-              "decimal": 11.0,
-              "ev_pct": -22.05
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
-          "player": "Tennessee Volunteers",
-          "true_prob": 0.0355,
-          "fair_american": 2717,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 2000,
-              "decimal": 21.0,
-              "ev_pct": -25.45
-            },
-            "draftkings": {
-              "american": 2100,
-              "decimal": 22.0,
-              "ev_pct": -21.9
-            },
-            "betmgm": {
-              "american": 2000,
-              "decimal": 21.0,
-              "ev_pct": -25.45
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
-          "player": "Wake Forest Demon Deacons",
-          "true_prob": 0.03504,
-          "fair_american": 2754,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 1900,
-              "decimal": 20.0,
-              "ev_pct": -29.92
-            },
-            "draftkings": {
-              "american": 2150,
-              "decimal": 22.5,
-              "ev_pct": -21.16
-            },
-            "betmgm": {
-              "american": 2000,
-              "decimal": 21.0,
-              "ev_pct": -26.41
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
-          "player": "Oregon Ducks",
-          "true_prob": 0.03337,
-          "fair_american": 2896,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 2200,
-              "decimal": 23.0,
-              "ev_pct": -23.24
-            },
-            "draftkings": {
-              "american": 2200,
-              "decimal": 23.0,
-              "ev_pct": -23.24
-            },
-            "betmgm": {
-              "american": 2200,
-              "decimal": 23.0,
-              "ev_pct": -23.24
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Utah Utes",
-          "true_prob": 0.02922,
-          "fair_american": 3322,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 2500,
-              "decimal": 26.0,
-              "ev_pct": -24.03
-            },
-            "draftkings": {
-              "american": 2500,
-              "decimal": 26.0,
-              "ev_pct": -24.03
-            },
-            "betmgm": {
-              "american": 2500,
-              "decimal": 26.0,
-              "ev_pct": -24.03
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Indiana Hoosiers",
-          "true_prob": 0.01251,
-          "fair_american": 7892,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 8000,
-              "decimal": 81.0,
-              "ev_pct": 1.35
-            },
-            "draftkings": {
-              "american": 7400,
-              "decimal": 75.0,
-              "ev_pct": -6.16
-            },
-            "betmgm": {
-              "american": 8000,
-              "decimal": 81.0,
-              "ev_pct": 1.35
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Texas Tech Red Raiders",
-          "true_prob": 0.0125,
-          "fair_american": 7902,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 5500,
-              "decimal": 56.0,
-              "ev_pct": -30.02
-            },
-            "draftkings": {
-              "american": 5400,
-              "decimal": 55.0,
-              "ev_pct": -31.27
-            },
-            "betmgm": {
-              "american": 5500,
-              "decimal": 56.0,
-              "ev_pct": -30.02
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Iowa Hawkeyes",
-          "true_prob": 0.01058,
-          "fair_american": 9349,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 6500,
-              "decimal": 66.0,
-              "ev_pct": -30.15
-            },
-            "draftkings": {
-              "american": 6000,
-              "decimal": 61.0,
-              "ev_pct": -35.45
-            },
-            "betmgm": {
-              "american": 6000,
-              "decimal": 61.0,
-              "ev_pct": -35.45
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "BYU Cougars",
-          "true_prob": 0.00841,
-          "fair_american": 11790,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 7500,
-              "decimal": 76.0,
-              "ev_pct": -36.08
-            },
-            "draftkings": {
-              "american": 9000,
-              "decimal": 91.0,
-              "ev_pct": -23.46
-            },
-            "betmgm": {
-              "american": 8000,
-              "decimal": 81.0,
+              "american": 800,
+              "decimal": 9.0,
               "ev_pct": -31.87
             }
           },
@@ -345,25 +191,200 @@
           "best_book_display": "DraftKings"
         },
         {
-          "player": "UCLA Bruins",
-          "true_prob": 0.00491,
-          "fair_american": 20272,
+          "player": "Indiana Hoosiers",
+          "true_prob": 0.04203,
+          "fair_american": 2279,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -50.42
+              "american": 1700,
+              "decimal": 18.0,
+              "ev_pct": -24.34
             },
             "draftkings": {
-              "american": 15000,
-              "decimal": 151.0,
-              "ev_pct": -25.88
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -11.73
             },
             "betmgm": {
-              "american": 15000,
-              "decimal": 151.0,
-              "ev_pct": -25.88
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -11.73
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Tennessee Volunteers",
+          "true_prob": 0.03774,
+          "fair_american": 2550,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 1800,
+              "decimal": 19.0,
+              "ev_pct": -28.29
+            },
+            "draftkings": {
+              "american": 2100,
+              "decimal": 22.0,
+              "ev_pct": -16.97
+            },
+            "betmgm": {
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -20.75
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Utah Utes",
+          "true_prob": 0.03774,
+          "fair_american": 2550,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 2500,
+              "decimal": 26.0,
+              "ev_pct": -1.88
+            },
+            "draftkings": {
+              "american": 2300,
+              "decimal": 24.0,
+              "ev_pct": -9.42
+            },
+            "betmgm": {
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -20.75
+            }
+          },
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
+        },
+        {
+          "player": "Wake Forest Demon Deacons",
+          "true_prob": 0.03774,
+          "fair_american": 2550,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 1800,
+              "decimal": 19.0,
+              "ev_pct": -28.29
+            },
+            "draftkings": {
+              "american": 2200,
+              "decimal": 23.0,
+              "ev_pct": -13.2
+            },
+            "betmgm": {
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -20.75
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Alabama Crimson Tide",
+          "true_prob": 0.02247,
+          "fair_american": 4351,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 2700,
+              "decimal": 28.0,
+              "ev_pct": -37.09
+            },
+            "draftkings": {
+              "american": 3500,
+              "decimal": 36.0,
+              "ev_pct": -19.12
+            },
+            "betmgm": {
+              "american": 3000,
+              "decimal": 31.0,
+              "ev_pct": -30.35
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Texas Tech Red Raiders",
+          "true_prob": 0.01837,
+          "fair_american": 5344,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 4500,
+              "decimal": 46.0,
+              "ev_pct": -15.51
+            },
+            "draftkings": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -6.33
+            },
+            "betmgm": {
+              "american": 4000,
+              "decimal": 41.0,
+              "ev_pct": -24.69
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Iowa Hawkeyes",
+          "true_prob": 0.01452,
+          "fair_american": 6786,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 5500,
+              "decimal": 56.0,
+              "ev_pct": -18.68
+            },
+            "draftkings": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -25.94
+            },
+            "betmgm": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -25.94
+            }
+          },
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
+        },
+        {
+          "player": "BYU Cougars",
+          "true_prob": 0.01083,
+          "fair_american": 9137,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -44.79
+            },
+            "draftkings": {
+              "american": 6000,
+              "decimal": 61.0,
+              "ev_pct": -33.96
+            },
+            "betmgm": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -44.79
             }
           },
           "best_book": "draftkings",
@@ -371,24 +392,24 @@
         },
         {
           "player": "USC Trojans",
-          "true_prob": 0.00295,
-          "fair_american": 33762,
+          "true_prob": 0.00332,
+          "fair_american": 30036,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -25.87
+              "ev_pct": -16.71
             },
             "draftkings": {
-              "american": 25000,
-              "decimal": 251.0,
-              "ev_pct": -25.87
+              "american": 20000,
+              "decimal": 201.0,
+              "ev_pct": -33.3
             },
             "betmgm": {
-              "american": 25000,
-              "decimal": 251.0,
-              "ev_pct": -25.87
+              "american": 10000,
+              "decimal": 101.0,
+              "ev_pct": -66.49
             }
           },
           "best_book": "fanduel",
@@ -396,114 +417,119 @@
         },
         {
           "player": "Boise State Broncos",
-          "true_prob": 0.00161,
-          "fair_american": 62082,
+          "true_prob": 0.00215,
+          "fair_american": 46443,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 30000,
-              "decimal": 301.0,
-              "ev_pct": -51.59
+              "american": 35000,
+              "decimal": 351.0,
+              "ev_pct": -24.59
             },
             "draftkings": {
               "american": 50000,
               "decimal": 501.0,
-              "ev_pct": -19.43
+              "ev_pct": 7.64
             },
             "betmgm": {
-              "american": 50000,
-              "decimal": 501.0,
-              "ev_pct": -19.43
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": -46.07
             }
           },
           "best_book": "draftkings",
           "best_book_display": "DraftKings"
         },
         {
-          "player": "Louisiana Tech Bulldogs",
-          "true_prob": 0.00041,
-          "fair_american": 244444,
+          "player": "UCLA Bruins",
+          "true_prob": 0.00124,
+          "fair_american": 80442,
           "analytics": null,
           "books": {
+            "fanduel": {
+              "american": 50000,
+              "decimal": 501.0,
+              "ev_pct": -37.8
+            },
+            "draftkings": {
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": -68.84
+            },
             "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": -18.17
+              "american": 30000,
+              "decimal": 301.0,
+              "ev_pct": -62.63
             }
           },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
-          "player": "New Mexico Lobos",
-          "true_prob": 0.0004,
-          "fair_american": 247855,
+          "player": "Liberty Flames",
+          "true_prob": 0.00059,
+          "fair_american": 169558,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 125000,
               "decimal": 1251.0,
-              "ev_pct": -49.55
+              "ev_pct": -26.26
+            },
+            "draftkings": {
+              "american": 200000,
+              "decimal": 2001.0,
+              "ev_pct": 17.94
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "New Mexico Lobos",
+          "true_prob": 0.00059,
+          "fair_american": 169558,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 125000,
+              "decimal": 1251.0,
+              "ev_pct": -26.26
             },
             "draftkings": {
               "american": 150000,
               "decimal": 1501.0,
-              "ev_pct": -39.46
+              "ev_pct": -11.53
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -19.3
+              "ev_pct": 17.94
             }
           },
           "best_book": "betmgm",
           "best_book_display": "BetMGM"
         },
         {
-          "player": "Liberty Flames",
-          "true_prob": 0.00038,
-          "fair_american": 264307,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 125000,
-              "decimal": 1251.0,
-              "ev_pct": -52.69
-            },
-            "draftkings": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": -24.32
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": -24.32
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
           "player": "UTSA Roadrunners",
-          "true_prob": 0.00032,
-          "fair_american": 312986,
+          "true_prob": 0.00059,
+          "fair_american": 169558,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 125000,
               "decimal": 1251.0,
-              "ev_pct": -60.04
+              "ev_pct": -26.26
             },
             "draftkings": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -36.09
+              "ev_pct": 17.94
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -36.09
+              "ev_pct": 17.94
             }
           },
           "best_book": "draftkings",
@@ -512,29 +538,131 @@
       ],
       "outlier_summary": [
         {
+          "book": "fanduel",
+          "decimal_odds": 501.0,
+          "american_odds": 50000,
+          "median_odds": 301.0,
+          "median_american": 30000,
+          "deviation_pct": 66.4,
+          "direction": "higher",
+          "player": "UCLA Bruins",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 2001.0,
+          "american_odds": 200000,
+          "median_odds": 1251.0,
+          "median_american": 125000,
+          "deviation_pct": 60.0,
+          "direction": "higher",
+          "player": "Liberty Flames",
+          "book_display": "DraftKings"
+        },
+        {
           "book": "betmgm",
           "decimal_odds": 2001.0,
           "american_odds": 200000,
-          "median_odds": 1501.0,
-          "median_american": 150000,
-          "deviation_pct": 33.3,
+          "median_odds": 1251.0,
+          "median_american": 125000,
+          "deviation_pct": 60.0,
           "direction": "higher",
           "player": "New Mexico Lobos",
           "book_display": "BetMGM"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 2001.0,
+          "american_odds": 200000,
+          "median_odds": 1251.0,
+          "median_american": 125000,
+          "deviation_pct": 60.0,
+          "direction": "higher",
+          "player": "UTSA Roadrunners",
+          "book_display": "DraftKings"
+        },
+        {
+          "book": "betmgm",
+          "decimal_odds": 2001.0,
+          "american_odds": 200000,
+          "median_odds": 1251.0,
+          "median_american": 125000,
+          "deviation_pct": 60.0,
+          "direction": "higher",
+          "player": "UTSA Roadrunners",
+          "book_display": "BetMGM"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 501.0,
+          "american_odds": 50000,
+          "median_odds": 351.0,
+          "median_american": 35000,
+          "deviation_pct": 42.7,
+          "direction": "higher",
+          "player": "Boise State Broncos",
+          "book_display": "DraftKings"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 9.0,
+          "american_odds": 800,
+          "median_odds": 7.0,
+          "median_american": 600,
+          "deviation_pct": 28.6,
+          "direction": "higher",
+          "player": "Texas Longhorns",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 251.0,
+          "american_odds": 25000,
+          "median_odds": 201.0,
+          "median_american": 20000,
+          "deviation_pct": 24.9,
+          "direction": "higher",
+          "player": "USC Trojans",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 1501.0,
+          "american_odds": 150000,
+          "median_odds": 1251.0,
+          "median_american": 125000,
+          "deviation_pct": 20.0,
+          "direction": "higher",
+          "player": "New Mexico Lobos",
+          "book_display": "DraftKings"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 36.0,
+          "american_odds": 3500,
+          "median_odds": 31.0,
+          "median_american": 3000,
+          "deviation_pct": 16.1,
+          "direction": "higher",
+          "player": "Alabama Crimson Tide",
+          "book_display": "DraftKings"
         }
       ],
       "book_vigs": {
-        "FanDuel": 20.7,
-        "DraftKings": 15.1,
-        "BetMGM": 18.3,
-        "BetRivers": 17.5
+        "FanDuel": 18.4,
+        "DraftKings": 13.0,
+        "BetMGM": 30.4,
+        "BetOnline": 15.4,
+        "BetRivers": 16.1
       },
       "nc_books_available": [
         "FanDuel",
         "DraftKings",
         "BetMGM"
       ],
-      "sharp_books_available": []
+      "sharp_books_available": [
+        "BetOnline"
+      ]
     }
   },
   "analytics": null
