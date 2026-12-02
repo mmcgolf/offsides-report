@@ -4,183 +4,113 @@
   "sport_key": "americanfootball_nfl_super_bowl_winner",
   "sport_group": "nfl",
   "event_date": "2027-02-14T23:35:00Z",
-  "days_to_resolution": 75,
-  "generated_at": "2026-12-01 03:20:53",
+  "days_to_resolution": 74,
+  "generated_at": "2026-12-02 11:26:12",
   "markets": {
     "outrights": {
       "market_key": "outrights",
       "market_name": "Futures / Winner",
-      "num_books": 5,
+      "num_books": 7,
       "num_nc_books": 3,
-      "num_sharp_books": 0,
-      "num_players": 32,
-      "min_edge_threshold": 2.92,
+      "num_sharp_books": 2,
+      "num_players": 25,
+      "min_edge_threshold": 2.91,
       "strong_picks": [
         {
-          "player": "New England Patriots",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 20000,
-          "decimal_odds": 201.0,
-          "fair_american": 13088,
-          "implied_prob": 0.00498,
-          "true_prob": 0.00758,
-          "ev_pct": 52.41,
+          "player": "Cleveland Browns",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 25000,
+          "decimal_odds": 251.0,
+          "fair_american": 15329,
+          "implied_prob": 0.00398,
+          "true_prob": 0.00648,
+          "ev_pct": 62.68,
           "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.07,
+          "kelly_pct": 0.06,
           "analytics": null
         },
         {
-          "player": "New York Jets",
+          "player": "Tampa Bay Buccaneers",
           "book": "betmgm",
           "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 164920,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00061,
-          "ev_pct": 21.26,
+          "american_odds": 25000,
+          "decimal_odds": 251.0,
+          "fair_american": 15329,
+          "implied_prob": 0.00398,
+          "true_prob": 0.00648,
+          "ev_pct": 62.68,
           "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
+          "kelly_pct": 0.06,
           "analytics": null
         },
         {
           "player": "Atlanta Falcons",
           "book": "fanduel",
           "book_display": "FanDuel",
-          "american_odds": 60000,
-          "decimal_odds": 601.0,
-          "fair_american": 51923,
-          "implied_prob": 0.00166,
-          "true_prob": 0.00192,
-          "ev_pct": 15.53,
+          "american_odds": 50000,
+          "decimal_odds": 501.0,
+          "fair_american": 38129,
+          "implied_prob": 0.002,
+          "true_prob": 0.00262,
+          "ev_pct": 31.05,
           "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.01,
+          "kelly_pct": 0.02,
           "analytics": null
         },
         {
-          "player": "Arizona Cardinals",
+          "player": "Houston Texans",
           "book": "betmgm",
           "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 178402,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00056,
-          "ev_pct": 12.1,
+          "american_odds": 5000,
+          "decimal_odds": 51.0,
+          "fair_american": 4690,
+          "implied_prob": 0.01961,
+          "true_prob": 0.02088,
+          "ev_pct": 6.47,
           "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
-          "analytics": null
-        },
-        {
-          "player": "Indianapolis Colts",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 178402,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00056,
-          "ev_pct": 12.1,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
-          "analytics": null
-        },
-        {
-          "player": "Los Angeles Chargers",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 178402,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00056,
-          "ev_pct": 12.1,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
-          "analytics": null
-        },
-        {
-          "player": "Miami Dolphins",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 178402,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00056,
-          "ev_pct": 12.1,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
-          "analytics": null
-        },
-        {
-          "player": "Tennessee Titans",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 178402,
-          "implied_prob": 0.0005,
-          "true_prob": 0.00056,
-          "ev_pct": 12.1,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
-          "analytics": null
-        },
-        {
-          "player": "New Orleans Saints",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 100000,
-          "decimal_odds": 1001.0,
-          "fair_american": 92845,
-          "implied_prob": 0.001,
-          "true_prob": 0.00108,
-          "ev_pct": 7.7,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.0,
+          "kelly_pct": 0.03,
           "analytics": null
         }
       ],
       "notable_picks": [
         {
-          "player": "Baltimore Ravens",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 100000,
-          "decimal_odds": 1001.0,
-          "fair_american": 96856,
-          "implied_prob": 0.001,
-          "true_prob": 0.00103,
-          "ev_pct": 3.24,
+          "player": "San Francisco 49ers",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 400,
+          "decimal_odds": 5.0,
+          "fair_american": 379,
+          "implied_prob": 0.2,
+          "true_prob": 0.20865,
+          "ev_pct": 4.33,
           "value_tier": "Notable Value",
-          "kelly_pct": 0.0,
+          "kelly_pct": 0.27,
           "analytics": null
         }
       ],
-      "all_value_count": 10,
+      "all_value_count": 5,
       "odds_table": [
         {
           "player": "San Francisco 49ers",
-          "true_prob": 0.18208,
-          "fair_american": 449,
+          "true_prob": 0.20865,
+          "fair_american": 379,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 420,
-              "decimal": 5.2,
-              "ev_pct": -5.32
+              "american": 400,
+              "decimal": 5.0,
+              "ev_pct": 4.33
             },
             "draftkings": {
               "american": 400,
               "decimal": 5.0,
-              "ev_pct": -8.96
+              "ev_pct": 4.33
             },
             "betmgm": {
-              "american": 375,
-              "decimal": 4.75,
-              "ev_pct": -13.51
+              "american": 380,
+              "decimal": 4.8,
+              "ev_pct": 0.15
             }
           },
           "best_book": "fanduel",
@@ -188,24 +118,24 @@
         },
         {
           "player": "Buffalo Bills",
-          "true_prob": 0.15872,
-          "fair_american": 530,
+          "true_prob": 0.16929,
+          "fair_american": 491,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 470,
-              "decimal": 5.7,
-              "ev_pct": -9.53
+              "american": 460,
+              "decimal": 5.6,
+              "ev_pct": -5.2
             },
             "draftkings": {
               "american": 460,
               "decimal": 5.6,
-              "ev_pct": -11.12
+              "ev_pct": -5.2
             },
             "betmgm": {
               "american": 450,
               "decimal": 5.5,
-              "ev_pct": -12.71
+              "ev_pct": -6.89
             }
           },
           "best_book": "fanduel",
@@ -213,24 +143,49 @@
         },
         {
           "player": "Chicago Bears",
-          "true_prob": 0.09369,
-          "fair_american": 967,
+          "true_prob": 0.09081,
+          "fair_american": 1001,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 850,
-              "decimal": 9.5,
-              "ev_pct": -10.99
+              "american": 800,
+              "decimal": 9.0,
+              "ev_pct": -18.28
             },
             "draftkings": {
               "american": 850,
               "decimal": 9.5,
-              "ev_pct": -10.99
+              "ev_pct": -13.73
             },
             "betmgm": {
-              "american": 800,
-              "decimal": 9.0,
-              "ev_pct": -15.68
+              "american": 700,
+              "decimal": 8.0,
+              "ev_pct": -27.36
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
+          "player": "Kansas City Chiefs",
+          "true_prob": 0.08222,
+          "fair_american": 1116,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 1000,
+              "decimal": 11.0,
+              "ev_pct": -9.56
+            },
+            "draftkings": {
+              "american": 950,
+              "decimal": 10.5,
+              "ev_pct": -13.67
+            },
+            "betmgm": {
+              "american": 950,
+              "decimal": 10.5,
+              "ev_pct": -13.67
             }
           },
           "best_book": "fanduel",
@@ -238,49 +193,24 @@
         },
         {
           "player": "Cincinnati Bengals",
-          "true_prob": 0.07826,
-          "fair_american": 1178,
+          "true_prob": 0.0751,
+          "fair_american": 1232,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1000,
-              "decimal": 11.0,
-              "ev_pct": -13.92
+              "american": 950,
+              "decimal": 10.5,
+              "ev_pct": -21.15
             },
             "draftkings": {
               "american": 950,
               "decimal": 10.5,
-              "ev_pct": -17.83
+              "ev_pct": -21.15
             },
             "betmgm": {
-              "american": 950,
-              "decimal": 10.5,
-              "ev_pct": -17.83
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Kansas City Chiefs",
-          "true_prob": 0.07791,
-          "fair_american": 1184,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 1000,
-              "decimal": 11.0,
-              "ev_pct": -14.3
-            },
-            "draftkings": {
-              "american": 950,
-              "decimal": 10.5,
-              "ev_pct": -18.2
-            },
-            "betmgm": {
-              "american": 950,
-              "decimal": 10.5,
-              "ev_pct": -18.2
+              "american": 900,
+              "decimal": 10.0,
+              "ev_pct": -24.9
             }
           },
           "best_book": "fanduel",
@@ -288,24 +218,24 @@
         },
         {
           "player": "Jacksonville Jaguars",
-          "true_prob": 0.07747,
-          "fair_american": 1191,
+          "true_prob": 0.0751,
+          "fair_american": 1232,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 1000,
               "decimal": 11.0,
-              "ev_pct": -14.78
+              "ev_pct": -17.39
             },
             "draftkings": {
               "american": 950,
               "decimal": 10.5,
-              "ev_pct": -18.66
+              "ev_pct": -21.15
             },
             "betmgm": {
               "american": 1000,
               "decimal": 11.0,
-              "ev_pct": -14.78
+              "ev_pct": -17.39
             }
           },
           "best_book": "fanduel",
@@ -313,74 +243,74 @@
         },
         {
           "player": "Los Angeles Rams",
-          "true_prob": 0.06282,
-          "fair_american": 1492,
+          "true_prob": 0.05952,
+          "fair_american": 1580,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1200,
-              "decimal": 13.0,
-              "ev_pct": -18.34
+              "american": 1300,
+              "decimal": 14.0,
+              "ev_pct": -16.68
             },
             "draftkings": {
               "american": 1200,
               "decimal": 13.0,
-              "ev_pct": -18.34
+              "ev_pct": -22.63
             },
             "betmgm": {
               "american": 1200,
               "decimal": 13.0,
-              "ev_pct": -18.34
+              "ev_pct": -22.63
             }
           },
           "best_book": "fanduel",
           "best_book_display": "FanDuel"
         },
         {
-          "player": "Denver Broncos",
-          "true_prob": 0.04288,
-          "fair_american": 2232,
+          "player": "Minnesota Vikings",
+          "true_prob": 0.04192,
+          "fair_american": 2286,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 1900,
               "decimal": 20.0,
-              "ev_pct": -14.25
+              "ev_pct": -16.16
             },
             "draftkings": {
-              "american": 1600,
-              "decimal": 17.0,
-              "ev_pct": -27.11
+              "american": 1800,
+              "decimal": 19.0,
+              "ev_pct": -20.36
             },
             "betmgm": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -9.96
+              "ev_pct": -11.97
             }
           },
           "best_book": "betmgm",
           "best_book_display": "BetMGM"
         },
         {
-          "player": "Minnesota Vikings",
-          "true_prob": 0.04276,
-          "fair_american": 2239,
+          "player": "Denver Broncos",
+          "true_prob": 0.03813,
+          "fair_american": 2523,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1700,
-              "decimal": 18.0,
-              "ev_pct": -23.04
-            },
-            "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -18.76
+              "ev_pct": -27.56
+            },
+            "draftkings": {
+              "american": 1600,
+              "decimal": 17.0,
+              "ev_pct": -35.18
             },
             "betmgm": {
-              "american": 1900,
-              "decimal": 20.0,
-              "ev_pct": -14.49
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -19.93
             }
           },
           "best_book": "betmgm",
@@ -388,24 +318,24 @@
         },
         {
           "player": "Detroit Lions",
-          "true_prob": 0.03887,
-          "fair_american": 2473,
+          "true_prob": 0.03355,
+          "fair_american": 2880,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -18.38
+              "ev_pct": -29.53
             },
             "draftkings": {
               "american": 1900,
               "decimal": 20.0,
-              "ev_pct": -22.27
+              "ev_pct": -32.89
             },
             "betmgm": {
-              "american": 1900,
-              "decimal": 20.0,
-              "ev_pct": -22.27
+              "american": 2000,
+              "decimal": 21.0,
+              "ev_pct": -29.53
             }
           },
           "best_book": "fanduel",
@@ -413,24 +343,24 @@
         },
         {
           "player": "Seattle Seahawks",
-          "true_prob": 0.03817,
-          "fair_american": 2520,
+          "true_prob": 0.02995,
+          "fair_american": 3239,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 2000,
-              "decimal": 21.0,
-              "ev_pct": -19.84
+              "american": 2200,
+              "decimal": 23.0,
+              "ev_pct": -31.12
             },
             "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -27.47
+              "ev_pct": -43.1
             },
             "betmgm": {
-              "american": 2200,
-              "decimal": 23.0,
-              "ev_pct": -12.2
+              "american": 2500,
+              "decimal": 26.0,
+              "ev_pct": -22.14
             }
           },
           "best_book": "betmgm",
@@ -438,24 +368,24 @@
         },
         {
           "player": "Houston Texans",
-          "true_prob": 0.01981,
-          "fair_american": 4947,
+          "true_prob": 0.02088,
+          "fair_american": 4690,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 3300,
-              "decimal": 34.0,
-              "ev_pct": -32.63
+              "american": 3500,
+              "decimal": 36.0,
+              "ev_pct": -24.84
             },
             "draftkings": {
               "american": 3800,
               "decimal": 39.0,
-              "ev_pct": -22.72
+              "ev_pct": -18.58
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": 1.05
+              "ev_pct": 6.47
             }
           },
           "best_book": "betmgm",
@@ -463,24 +393,24 @@
         },
         {
           "player": "New York Giants",
-          "true_prob": 0.01652,
-          "fair_american": 5954,
+          "true_prob": 0.01509,
+          "fair_american": 6529,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 4000,
-              "decimal": 41.0,
-              "ev_pct": -32.27
+              "american": 4500,
+              "decimal": 46.0,
+              "ev_pct": -30.6
             },
             "draftkings": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -24.01
+              "ev_pct": -30.6
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -15.75
+              "ev_pct": -23.06
             }
           },
           "best_book": "betmgm",
@@ -488,24 +418,24 @@
         },
         {
           "player": "Carolina Panthers",
-          "true_prob": 0.01176,
-          "fair_american": 8402,
+          "true_prob": 0.01027,
+          "fair_american": 9637,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 5000,
-              "decimal": 51.0,
-              "ev_pct": -40.02
+              "american": 4500,
+              "decimal": 46.0,
+              "ev_pct": -52.76
             },
             "draftkings": {
-              "american": 6500,
-              "decimal": 66.0,
-              "ev_pct": -22.37
+              "american": 4800,
+              "decimal": 49.0,
+              "ev_pct": -49.68
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -21.2
+              "ev_pct": -31.19
             }
           },
           "best_book": "betmgm",
@@ -513,124 +443,124 @@
         },
         {
           "player": "Green Bay Packers",
-          "true_prob": 0.01139,
-          "fair_american": 8683,
+          "true_prob": 0.01027,
+          "fair_american": 9637,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 6000,
-              "decimal": 61.0,
-              "ev_pct": -30.55
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -47.62
             },
             "draftkings": {
-              "american": 7000,
-              "decimal": 71.0,
-              "ev_pct": -19.17
+              "american": 6500,
+              "decimal": 66.0,
+              "ev_pct": -32.22
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -23.72
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
-          "player": "Tampa Bay Buccaneers",
-          "true_prob": 0.00958,
-          "fair_american": 10341,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -3.27
-            },
-            "draftkings": {
-              "american": 8000,
-              "decimal": 81.0,
-              "ev_pct": -22.42
-            },
-            "betmgm": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -3.27
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "New England Patriots",
-          "true_prob": 0.00758,
-          "fair_american": 13088,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 7000,
-              "decimal": 71.0,
-              "ev_pct": -46.16
-            },
-            "draftkings": {
-              "american": 9000,
-              "decimal": 91.0,
-              "ev_pct": -31.0
-            },
-            "betmgm": {
-              "american": 20000,
-              "decimal": 201.0,
-              "ev_pct": 52.41
+              "ev_pct": -31.19
             }
           },
           "best_book": "betmgm",
           "best_book_display": "BetMGM"
         },
         {
-          "player": "Pittsburgh Steelers",
-          "true_prob": 0.00723,
-          "fair_american": 13728,
+          "player": "Cleveland Browns",
+          "true_prob": 0.00648,
+          "fair_american": 15329,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 12500,
-              "decimal": 126.0,
-              "ev_pct": -8.88
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": 62.68
             },
             "draftkings": {
-              "american": 8400,
-              "decimal": 85.0,
-              "ev_pct": -38.53
+              "american": 20000,
+              "decimal": 201.0,
+              "ev_pct": 30.27
             },
             "betmgm": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -26.96
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": 62.68
             }
           },
           "best_book": "fanduel",
           "best_book_display": "FanDuel"
         },
         {
-          "player": "Washington Commanders",
-          "true_prob": 0.00659,
-          "fair_american": 15071,
+          "player": "Pittsburgh Steelers",
+          "true_prob": 0.00648,
+          "fair_american": 15329,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -33.43
+              "ev_pct": -34.54
             },
             "draftkings": {
-              "american": 11000,
-              "decimal": 111.0,
-              "ev_pct": -26.84
+              "american": 8400,
+              "decimal": 85.0,
+              "ev_pct": -44.91
             },
             "betmgm": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -33.43
+              "ev_pct": -34.54
+            }
+          },
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
+        },
+        {
+          "player": "Tampa Bay Buccaneers",
+          "true_prob": 0.00648,
+          "fair_american": 15329,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 17500,
+              "decimal": 176.0,
+              "ev_pct": 14.07
+            },
+            "draftkings": {
+              "american": 20000,
+              "decimal": 201.0,
+              "ev_pct": 30.27
+            },
+            "betmgm": {
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": 62.68
+            }
+          },
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
+        },
+        {
+          "player": "Washington Commanders",
+          "true_prob": 0.00648,
+          "fair_american": 15329,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 10000,
+              "decimal": 101.0,
+              "ev_pct": -34.54
+            },
+            "draftkings": {
+              "american": 11000,
+              "decimal": 111.0,
+              "ev_pct": -28.06
+            },
+            "betmgm": {
+              "american": 10000,
+              "decimal": 101.0,
+              "ev_pct": -34.54
             }
           },
           "best_book": "draftkings",
@@ -638,328 +568,153 @@
         },
         {
           "player": "Dallas Cowboys",
-          "true_prob": 0.00397,
-          "fair_american": 25089,
+          "true_prob": 0.00398,
+          "fair_american": 25000,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -20.2
+              "ev_pct": -19.92
             },
             "draftkings": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -40.05
+              "ev_pct": -39.84
             },
             "betmgm": {
-              "american": 15000,
-              "decimal": 151.0,
-              "ev_pct": -40.05
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": 0.0
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
-          "player": "Cleveland Browns",
-          "true_prob": 0.00279,
-          "fair_american": 35772,
+          "player": "New England Patriots",
+          "true_prob": 0.00398,
+          "fair_american": 25000,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 25000,
-              "decimal": 251.0,
-              "ev_pct": -30.03
+              "american": 8000,
+              "decimal": 81.0,
+              "ev_pct": -67.73
             },
             "draftkings": {
-              "american": 20000,
-              "decimal": 201.0,
-              "ev_pct": -43.97
+              "american": 9000,
+              "decimal": 91.0,
+              "ev_pct": -63.74
             },
             "betmgm": {
-              "american": 25000,
-              "decimal": 251.0,
-              "ev_pct": -30.03
+              "american": 20000,
+              "decimal": 201.0,
+              "ev_pct": -19.92
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Atlanta Falcons",
-          "true_prob": 0.00192,
-          "fair_american": 51923,
+          "true_prob": 0.00262,
+          "fair_american": 38129,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 50000,
+              "decimal": 501.0,
+              "ev_pct": 31.05
+            },
+            "draftkings": {
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": -34.34
+            },
+            "betmgm": {
+              "american": 50000,
+              "decimal": 501.0,
+              "ev_pct": 31.05
+            }
+          },
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
+        },
+        {
+          "player": "Baltimore Ravens",
+          "true_prob": 0.00101,
+          "fair_american": 99005,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 75000,
+              "decimal": 751.0,
+              "ev_pct": -24.22
+            },
+            "draftkings": {
+              "american": 50000,
+              "decimal": 501.0,
+              "ev_pct": -49.45
+            },
+            "betmgm": {
+              "american": 100000,
+              "decimal": 1001.0,
+              "ev_pct": 1.0
+            }
+          },
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
+        },
+        {
+          "player": "Las Vegas Raiders",
+          "true_prob": 0.00101,
+          "fair_american": 99005,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 60000,
               "decimal": 601.0,
-              "ev_pct": 15.53
-            },
-            "draftkings": {
-              "american": 25000,
-              "decimal": 251.0,
-              "ev_pct": -51.75
-            },
-            "betmgm": {
-              "american": 50000,
-              "decimal": 501.0,
-              "ev_pct": -3.7
-            }
-          },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
-        },
-        {
-          "player": "Las Vegas Raiders",
-          "true_prob": 0.00111,
-          "fair_american": 90205,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 40000,
-              "decimal": 401.0,
-              "ev_pct": -55.6
+              "ev_pct": -39.36
             },
             "draftkings": {
               "american": 75000,
               "decimal": 751.0,
-              "ev_pct": -16.84
+              "ev_pct": -24.22
             },
             "betmgm": {
               "american": 75000,
               "decimal": 751.0,
-              "ev_pct": -16.84
+              "ev_pct": -24.22
             }
           },
           "best_book": "draftkings",
           "best_book_display": "DraftKings"
         },
         {
-          "player": "New Orleans Saints",
-          "true_prob": 0.00108,
-          "fair_american": 92845,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 50000,
-              "decimal": 501.0,
-              "ev_pct": -46.1
-            },
-            "draftkings": {
-              "american": 70000,
-              "decimal": 701.0,
-              "ev_pct": -24.58
-            },
-            "betmgm": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": 7.7
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Baltimore Ravens",
-          "true_prob": 0.00103,
-          "fair_american": 96856,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 60000,
-              "decimal": 601.0,
-              "ev_pct": -38.01
-            },
-            "draftkings": {
-              "american": 50000,
-              "decimal": 501.0,
-              "ev_pct": -48.33
-            },
-            "betmgm": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": 3.24
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
           "player": "Philadelphia Eagles",
-          "true_prob": 0.00063,
-          "fair_american": 159342,
+          "true_prob": 0.00075,
+          "fair_american": 133595,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 100000,
               "decimal": 1001.0,
-              "ev_pct": -37.22
+              "ev_pct": -25.13
             },
             "draftkings": {
               "american": 100000,
               "decimal": 1001.0,
-              "ev_pct": -37.22
+              "ev_pct": -25.13
             },
             "betmgm": {
               "american": 100000,
               "decimal": 1001.0,
-              "ev_pct": -37.22
+              "ev_pct": -25.13
             }
           },
           "best_book": "fanduel",
           "best_book_display": "FanDuel"
-        },
-        {
-          "player": "New York Jets",
-          "true_prob": 0.00061,
-          "fair_american": 164920,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -39.34
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -39.34
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 21.26
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Arizona Cardinals",
-          "true_prob": 0.00056,
-          "fair_american": 178402,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 12.1
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Indianapolis Colts",
-          "true_prob": 0.00056,
-          "fair_american": 178402,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 12.1
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Los Angeles Chargers",
-          "true_prob": 0.00056,
-          "fair_american": 178402,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 12.1
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Miami Dolphins",
-          "true_prob": 0.00056,
-          "fair_american": 178402,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 12.1
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Tennessee Titans",
-          "true_prob": 0.00056,
-          "fair_american": 178402,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "draftkings": {
-              "american": 100000,
-              "decimal": 1001.0,
-              "ev_pct": -43.92
-            },
-            "betmgm": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 12.1
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
         }
       ],
       "outlier_summary": [
@@ -967,100 +722,23 @@
           "book": "betmgm",
           "decimal_odds": 201.0,
           "american_odds": 20000,
-          "median_odds": 91.0,
-          "median_american": 9000,
-          "deviation_pct": 120.9,
+          "median_odds": 101.0,
+          "median_american": 10000,
+          "deviation_pct": 99.0,
           "direction": "higher",
           "player": "New England Patriots",
           "book_display": "BetMGM"
         },
         {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "Arizona Cardinals",
-          "book_display": "BetMGM"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "Indianapolis Colts",
-          "book_display": "BetMGM"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "Los Angeles Chargers",
-          "book_display": "BetMGM"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "Miami Dolphins",
-          "book_display": "BetMGM"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "New York Jets",
-          "book_display": "BetMGM"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
-          "median_odds": 1001.0,
-          "median_american": 100000,
-          "deviation_pct": 99.9,
-          "direction": "higher",
-          "player": "Tennessee Titans",
-          "book_display": "BetMGM"
-        },
-        {
           "book": "fanduel",
-          "decimal_odds": 601.0,
-          "american_odds": 60000,
+          "decimal_odds": 501.0,
+          "american_odds": 50000,
           "median_odds": 301.0,
           "median_american": 30000,
-          "deviation_pct": 99.7,
+          "deviation_pct": 66.4,
           "direction": "higher",
           "player": "Atlanta Falcons",
           "book_display": "FanDuel"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 1001.0,
-          "american_odds": 100000,
-          "median_odds": 601.0,
-          "median_american": 60000,
-          "deviation_pct": 66.6,
-          "direction": "higher",
-          "player": "Baltimore Ravens",
-          "book_display": "BetMGM"
         },
         {
           "book": "betmgm",
@@ -1075,73 +753,100 @@
         },
         {
           "book": "betmgm",
+          "decimal_odds": 251.0,
+          "american_odds": 25000,
+          "median_odds": 151.0,
+          "median_american": 15000,
+          "deviation_pct": 66.2,
+          "direction": "higher",
+          "player": "Tampa Bay Buccaneers",
+          "book_display": "BetMGM"
+        },
+        {
+          "book": "betmgm",
           "decimal_odds": 1001.0,
           "american_odds": 100000,
-          "median_odds": 701.0,
-          "median_american": 70000,
-          "deviation_pct": 42.8,
+          "median_odds": 751.0,
+          "median_american": 75000,
+          "deviation_pct": 33.3,
           "direction": "higher",
-          "player": "New Orleans Saints",
+          "player": "Baltimore Ravens",
+          "book_display": "BetMGM"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 201.0,
+          "american_odds": 20000,
+          "median_odds": 151.0,
+          "median_american": 15000,
+          "deviation_pct": 33.1,
+          "direction": "higher",
+          "player": "Tampa Bay Buccaneers",
+          "book_display": "DraftKings"
+        },
+        {
+          "book": "betmgm",
+          "decimal_odds": 67.0,
+          "american_odds": 6600,
+          "median_odds": 51.0,
+          "median_american": 5000,
+          "deviation_pct": 31.4,
+          "direction": "higher",
+          "player": "Carolina Panthers",
+          "book_display": "BetMGM"
+        },
+        {
+          "book": "betmgm",
+          "decimal_odds": 251.0,
+          "american_odds": 25000,
+          "median_odds": 201.0,
+          "median_american": 20000,
+          "deviation_pct": 24.9,
+          "direction": "higher",
+          "player": "Dallas Cowboys",
           "book_display": "BetMGM"
         },
         {
           "book": "betmgm",
           "decimal_odds": 51.0,
           "american_odds": 5000,
-          "median_odds": 39.0,
-          "median_american": 3800,
-          "deviation_pct": 30.8,
+          "median_odds": 41.0,
+          "median_american": 4000,
+          "deviation_pct": 24.4,
           "direction": "higher",
           "player": "Houston Texans",
           "book_display": "BetMGM"
         },
         {
           "book": "fanduel",
-          "decimal_odds": 126.0,
-          "american_odds": 12500,
-          "median_odds": 101.0,
-          "median_american": 10000,
-          "deviation_pct": 24.8,
-          "direction": "higher",
-          "player": "Pittsburgh Steelers",
-          "book_display": "FanDuel"
-        },
-        {
-          "book": "fanduel",
-          "decimal_odds": 101.0,
-          "american_odds": 10000,
-          "median_odds": 81.0,
-          "median_american": 8000,
-          "deviation_pct": 24.7,
+          "decimal_odds": 176.0,
+          "american_odds": 17500,
+          "median_odds": 151.0,
+          "median_american": 15000,
+          "deviation_pct": 16.6,
           "direction": "higher",
           "player": "Tampa Bay Buccaneers",
           "book_display": "FanDuel"
-        },
-        {
-          "book": "betmgm",
-          "decimal_odds": 101.0,
-          "american_odds": 10000,
-          "median_odds": 81.0,
-          "median_american": 8000,
-          "deviation_pct": 24.7,
-          "direction": "higher",
-          "player": "Tampa Bay Buccaneers",
-          "book_display": "BetMGM"
         }
       ],
       "book_vigs": {
-        "FanDuel": 17.9,
-        "BetRivers": 20.1,
-        "DraftKings": 20.9,
-        "Bovada": 14.5,
-        "BetMGM": 17.7
+        "FanDuel": 18.3,
+        "BetOnline": 10.8,
+        "BetRivers": 19.4,
+        "DraftKings": 20.7,
+        "Bovada": 14.2,
+        "BetMGM": 17.5,
+        "LowVig": 10.8
       },
       "nc_books_available": [
         "FanDuel",
         "DraftKings",
         "BetMGM"
       ],
-      "sharp_books_available": []
+      "sharp_books_available": [
+        "LowVig",
+        "BetOnline"
+      ]
     }
   },
   "analytics": null
