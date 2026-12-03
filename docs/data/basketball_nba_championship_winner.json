@@ -4,8 +4,8 @@
   "sport_key": "basketball_nba_championship_winner",
   "sport_group": "nba",
   "event_date": "2027-06-19T00:40:00Z",
-  "days_to_resolution": 198,
-  "generated_at": "2026-12-02 11:26:12",
+  "days_to_resolution": 197,
+  "generated_at": "2026-12-03 15:23:14",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -14,34 +14,48 @@
       "num_nc_books": 2,
       "num_sharp_books": 1,
       "num_players": 30,
-      "min_edge_threshold": 4.44,
+      "min_edge_threshold": 4.43,
       "strong_picks": [
+        {
+          "player": "Toronto Raptors",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 3000,
+          "decimal_odds": 31.0,
+          "fair_american": 2513,
+          "implied_prob": 0.03226,
+          "true_prob": 0.03827,
+          "ev_pct": 18.63,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.16,
+          "analytics": null
+        },
+        {
+          "player": "Dallas Mavericks",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 25000,
+          "decimal_odds": 251.0,
+          "fair_american": 21623,
+          "implied_prob": 0.00398,
+          "true_prob": 0.0046,
+          "ev_pct": 15.55,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.02,
+          "analytics": null
+        },
         {
           "player": "Washington Wizards",
           "book": "fanduel",
           "book_display": "FanDuel",
-          "american_odds": 200000,
-          "decimal_odds": 2001.0,
-          "fair_american": 133645,
-          "implied_prob": 0.0005,
+          "american_odds": 150000,
+          "decimal_odds": 1501.0,
+          "fair_american": 132508,
+          "implied_prob": 0.00067,
           "true_prob": 0.00075,
-          "ev_pct": 49.61,
+          "ev_pct": 13.19,
           "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.01,
-          "analytics": null
-        },
-        {
-          "player": "Memphis Grizzlies",
-          "book": "fanduel",
-          "book_display": "FanDuel",
-          "american_odds": 22500,
-          "decimal_odds": 226.0,
-          "fair_american": 18537,
-          "implied_prob": 0.00442,
-          "true_prob": 0.00537,
-          "ev_pct": 21.27,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.02,
+          "kelly_pct": 0.0,
           "analytics": null
         }
       ],
@@ -52,10 +66,10 @@
           "book_display": "FanDuel",
           "american_odds": 3500,
           "decimal_odds": 36.0,
-          "fair_american": 3240,
+          "fair_american": 3226,
           "implied_prob": 0.02778,
-          "true_prob": 0.02994,
-          "ev_pct": 7.79,
+          "true_prob": 0.03007,
+          "ev_pct": 8.24,
           "value_tier": "Notable Value",
           "kelly_pct": 0.06,
           "analytics": null
@@ -66,60 +80,32 @@
           "book_display": "BetMGM",
           "american_odds": 3500,
           "decimal_odds": 36.0,
-          "fair_american": 3240,
+          "fair_american": 3226,
           "implied_prob": 0.02778,
-          "true_prob": 0.02994,
-          "ev_pct": 7.79,
+          "true_prob": 0.03007,
+          "ev_pct": 8.24,
           "value_tier": "Notable Value",
           "kelly_pct": 0.06,
-          "analytics": null
-        },
-        {
-          "player": "Toronto Raptors",
-          "book": "fanduel",
-          "book_display": "FanDuel",
-          "american_odds": 2700,
-          "decimal_odds": 28.0,
-          "fair_american": 2523,
-          "implied_prob": 0.03571,
-          "true_prob": 0.03812,
-          "ev_pct": 6.74,
-          "value_tier": "Notable Value",
-          "kelly_pct": 0.06,
-          "analytics": null
-        },
-        {
-          "player": "Golden State Warriors",
-          "book": "betmgm",
-          "book_display": "BetMGM",
-          "american_odds": 5000,
-          "decimal_odds": 51.0,
-          "fair_american": 4691,
-          "implied_prob": 0.01961,
-          "true_prob": 0.02087,
-          "ev_pct": 6.45,
-          "value_tier": "Notable Value",
-          "kelly_pct": 0.03,
           "analytics": null
         }
       ],
-      "all_value_count": 6,
+      "all_value_count": 5,
       "odds_table": [
         {
           "player": "San Antonio Spurs",
-          "true_prob": 0.22989,
-          "fair_american": 335,
+          "true_prob": 0.23029,
+          "fair_american": 334,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 270,
               "decimal": 3.7,
-              "ev_pct": -14.94
+              "ev_pct": -14.79
             },
             "betmgm": {
               "american": 300,
               "decimal": 4.0,
-              "ev_pct": -8.05
+              "ev_pct": -7.88
             }
           },
           "best_book": "betmgm",
@@ -127,19 +113,19 @@
         },
         {
           "player": "Philadelphia 76ers",
-          "true_prob": 0.10133,
-          "fair_american": 887,
+          "true_prob": 0.1016,
+          "fair_american": 884,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 900,
               "decimal": 10.0,
-              "ev_pct": 1.33
+              "ev_pct": 1.6
             },
             "betmgm": {
               "american": 800,
               "decimal": 9.0,
-              "ev_pct": -8.8
+              "ev_pct": -8.56
             }
           },
           "best_book": "fanduel",
@@ -147,19 +133,19 @@
         },
         {
           "player": "Oklahoma City Thunder",
-          "true_prob": 0.09079,
-          "fair_american": 1001,
+          "true_prob": 0.09105,
+          "fair_american": 998,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 650,
               "decimal": 7.5,
-              "ev_pct": -31.9
+              "ev_pct": -31.71
             },
             "betmgm": {
               "american": 700,
               "decimal": 8.0,
-              "ev_pct": -27.36
+              "ev_pct": -27.16
             }
           },
           "best_book": "betmgm",
@@ -167,39 +153,39 @@
         },
         {
           "player": "Boston Celtics",
-          "true_prob": 0.08221,
-          "fair_american": 1116,
+          "true_prob": 0.08245,
+          "fair_american": 1113,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 750,
-              "decimal": 8.5,
-              "ev_pct": -30.12
+              "american": 800,
+              "decimal": 9.0,
+              "ev_pct": -25.79
             },
             "betmgm": {
               "american": 800,
               "decimal": 9.0,
-              "ev_pct": -26.01
+              "ev_pct": -25.79
             }
           },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
           "player": "Houston Rockets",
-          "true_prob": 0.07509,
-          "fair_american": 1232,
+          "true_prob": 0.07532,
+          "fair_american": 1228,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 1100,
               "decimal": 12.0,
-              "ev_pct": -9.9
+              "ev_pct": -9.62
             },
             "betmgm": {
               "american": 1100,
               "decimal": 12.0,
-              "ev_pct": -9.9
+              "ev_pct": -9.62
             }
           },
           "best_book": "fanduel",
@@ -207,19 +193,19 @@
         },
         {
           "player": "Minnesota Timberwolves",
-          "true_prob": 0.06908,
-          "fair_american": 1348,
+          "true_prob": 0.0693,
+          "fair_american": 1343,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 1200,
               "decimal": 13.0,
-              "ev_pct": -10.2
+              "ev_pct": -9.91
             },
             "betmgm": {
               "american": 1100,
               "decimal": 12.0,
-              "ev_pct": -17.11
+              "ev_pct": -16.84
             }
           },
           "best_book": "fanduel",
@@ -227,19 +213,19 @@
         },
         {
           "player": "New York Knicks",
-          "true_prob": 0.06908,
-          "fair_american": 1348,
+          "true_prob": 0.0693,
+          "fair_american": 1343,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 800,
               "decimal": 9.0,
-              "ev_pct": -37.83
+              "ev_pct": -37.63
             },
             "betmgm": {
               "american": 900,
               "decimal": 10.0,
-              "ev_pct": -30.92
+              "ev_pct": -30.7
             }
           },
           "best_book": "betmgm",
@@ -247,19 +233,19 @@
         },
         {
           "player": "Detroit Pistons",
-          "true_prob": 0.03812,
-          "fair_american": 2523,
+          "true_prob": 0.03827,
+          "fair_american": 2513,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -19.95
+              "ev_pct": -19.64
             },
             "betmgm": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -12.32
+              "ev_pct": -11.98
             }
           },
           "best_book": "betmgm",
@@ -267,19 +253,19 @@
         },
         {
           "player": "Los Angeles Lakers",
-          "true_prob": 0.03812,
-          "fair_american": 2523,
+          "true_prob": 0.03827,
+          "fair_american": 2513,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -12.32
+              "ev_pct": -11.98
             },
             "betmgm": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -19.95
+              "ev_pct": -19.64
             }
           },
           "best_book": "fanduel",
@@ -287,19 +273,19 @@
         },
         {
           "player": "Toronto Raptors",
-          "true_prob": 0.03812,
-          "fair_american": 2523,
+          "true_prob": 0.03827,
+          "fair_american": 2513,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 2700,
-              "decimal": 28.0,
-              "ev_pct": 6.74
+              "american": 3000,
+              "decimal": 31.0,
+              "ev_pct": 18.63
             },
             "betmgm": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -0.89
+              "ev_pct": -0.5
             }
           },
           "best_book": "fanduel",
@@ -307,19 +293,19 @@
         },
         {
           "player": "Miami Heat",
-          "true_prob": 0.02994,
-          "fair_american": 3240,
+          "true_prob": 0.03007,
+          "fair_american": 3226,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": 7.79
+              "ev_pct": 8.24
             },
             "betmgm": {
               "american": 3000,
               "decimal": 31.0,
-              "ev_pct": -7.18
+              "ev_pct": -6.8
             }
           },
           "best_book": "fanduel",
@@ -327,19 +313,19 @@
         },
         {
           "player": "Portland Trail Blazers",
-          "true_prob": 0.02994,
-          "fair_american": 3240,
+          "true_prob": 0.03007,
+          "fair_american": 3226,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 3300,
-              "decimal": 34.0,
-              "ev_pct": 1.8
+              "american": 3000,
+              "decimal": 31.0,
+              "ev_pct": -6.8
             },
             "betmgm": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": 7.79
+              "ev_pct": 8.24
             }
           },
           "best_book": "betmgm",
@@ -347,39 +333,19 @@
         },
         {
           "player": "Denver Nuggets",
-          "true_prob": 0.02537,
-          "fair_american": 3842,
+          "true_prob": 0.02548,
+          "fair_american": 3825,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 2500,
-              "decimal": 26.0,
-              "ev_pct": -34.04
+              "american": 2700,
+              "decimal": 28.0,
+              "ev_pct": -28.66
             },
             "betmgm": {
               "american": 3000,
               "decimal": 31.0,
-              "ev_pct": -21.36
-            }
-          },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
-        },
-        {
-          "player": "Golden State Warriors",
-          "true_prob": 0.02087,
-          "fair_american": 4691,
-          "analytics": null,
-          "books": {
-            "fanduel": {
-              "american": 4500,
-              "decimal": 46.0,
-              "ev_pct": -3.99
-            },
-            "betmgm": {
-              "american": 5000,
-              "decimal": 51.0,
-              "ev_pct": 6.45
+              "ev_pct": -21.02
             }
           },
           "best_book": "betmgm",
@@ -387,39 +353,59 @@
         },
         {
           "player": "Cleveland Cavaliers",
-          "true_prob": 0.01851,
-          "fair_american": 5301,
+          "true_prob": 0.0186,
+          "fair_american": 5276,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -24.09
+              "ev_pct": -23.73
             },
             "betmgm": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -24.09
+              "ev_pct": -23.73
             }
           },
           "best_book": "fanduel",
           "best_book_display": "FanDuel"
         },
         {
+          "player": "Golden State Warriors",
+          "true_prob": 0.0186,
+          "fair_american": 5276,
+          "analytics": null,
+          "books": {
+            "fanduel": {
+              "american": 4500,
+              "decimal": 46.0,
+              "ev_pct": -14.43
+            },
+            "betmgm": {
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -5.13
+            }
+          },
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
+        },
+        {
           "player": "Indiana Pacers",
-          "true_prob": 0.01251,
-          "fair_american": 7892,
+          "true_prob": 0.01184,
+          "fair_american": 8345,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 7000,
               "decimal": 71.0,
-              "ev_pct": -11.16
+              "ev_pct": -15.93
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -16.17
+              "ev_pct": -20.67
             }
           },
           "best_book": "fanduel",
@@ -427,19 +413,19 @@
         },
         {
           "player": "Atlanta Hawks",
-          "true_prob": 0.01027,
-          "fair_american": 9639,
+          "true_prob": 0.01032,
+          "fair_american": 9587,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -16.83
+              "ev_pct": -16.38
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -16.83
+              "ev_pct": -16.38
             }
           },
           "best_book": "fanduel",
@@ -447,19 +433,19 @@
         },
         {
           "player": "Memphis Grizzlies",
-          "true_prob": 0.00537,
-          "fair_american": 18537,
+          "true_prob": 0.0054,
+          "fair_american": 18421,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 22500,
-              "decimal": 226.0,
-              "ev_pct": 21.27
+              "american": 15000,
+              "decimal": 151.0,
+              "ev_pct": -18.47
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -18.98
+              "ev_pct": -18.47
             }
           },
           "best_book": "fanduel",
@@ -467,39 +453,39 @@
         },
         {
           "player": "Orlando Magic",
-          "true_prob": 0.00537,
-          "fair_american": 18537,
+          "true_prob": 0.0054,
+          "fair_american": 18421,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 8000,
-              "decimal": 81.0,
-              "ev_pct": -56.54
+              "american": 7500,
+              "decimal": 76.0,
+              "ev_pct": -58.97
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -56.54
+              "ev_pct": -56.27
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Dallas Mavericks",
-          "true_prob": 0.00457,
-          "fair_american": 21762,
+          "true_prob": 0.0046,
+          "fair_american": 21623,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 20000,
-              "decimal": 201.0,
-              "ev_pct": -8.06
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": 15.55
             },
             "betmgm": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -8.06
+              "ev_pct": -7.47
             }
           },
           "best_book": "fanduel",
@@ -507,39 +493,39 @@
         },
         {
           "player": "Phoenix Suns",
-          "true_prob": 0.00154,
-          "fair_american": 64924,
+          "true_prob": 0.00155,
+          "fair_american": 64426,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 50000,
-              "decimal": 501.0,
-              "ev_pct": -22.95
+              "american": 30000,
+              "decimal": 301.0,
+              "ev_pct": -53.35
             },
             "betmgm": {
               "american": 50000,
               "decimal": 501.0,
-              "ev_pct": -22.95
+              "ev_pct": -22.36
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Charlotte Hornets",
           "true_prob": 0.00075,
-          "fair_american": 133645,
+          "fair_american": 132508,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 75000,
               "decimal": 751.0,
-              "ev_pct": -43.85
+              "ev_pct": -43.37
             },
             "betmgm": {
               "american": 100000,
               "decimal": 1001.0,
-              "ev_pct": -25.16
+              "ev_pct": -24.51
             }
           },
           "best_book": "betmgm",
@@ -548,18 +534,18 @@
         {
           "player": "Washington Wizards",
           "true_prob": 0.00075,
-          "fair_american": 133645,
+          "fair_american": 132508,
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 200000,
-              "decimal": 2001.0,
-              "ev_pct": 49.61
+              "american": 150000,
+              "decimal": 1501.0,
+              "ev_pct": 13.19
             },
             "betmgm": {
               "american": 100000,
               "decimal": 1001.0,
-              "ev_pct": -25.16
+              "ev_pct": -24.51
             }
           },
           "best_book": "fanduel",
@@ -568,18 +554,18 @@
         {
           "player": "Los Angeles Clippers",
           "true_prob": 0.00049,
-          "fair_american": 203888,
+          "fair_american": 202052,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -1.91
+              "ev_pct": -1.02
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -1.91
+              "ev_pct": -1.02
             }
           },
           "best_book": "fanduel",
@@ -588,18 +574,18 @@
         {
           "player": "Utah Jazz",
           "true_prob": 0.00049,
-          "fair_american": 203888,
+          "fair_american": 202052,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -1.91
+              "ev_pct": -1.02
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -1.91
+              "ev_pct": -1.02
             }
           },
           "best_book": "fanduel",
@@ -607,19 +593,19 @@
         },
         {
           "player": "Chicago Bulls",
-          "true_prob": 0.00036,
-          "fair_american": 275138,
+          "true_prob": 0.00037,
+          "fair_american": 272563,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -27.3
+              "ev_pct": -26.61
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -27.3
+              "ev_pct": -26.61
             }
           },
           "best_book": "fanduel",
@@ -627,19 +613,19 @@
         },
         {
           "player": "New Orleans Pelicans",
-          "true_prob": 0.00036,
-          "fair_american": 275138,
+          "true_prob": 0.00037,
+          "fair_american": 272563,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -27.3
+              "ev_pct": -26.61
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -27.3
+              "ev_pct": -26.61
             }
           },
           "best_book": "fanduel",
@@ -648,18 +634,18 @@
         {
           "player": "Brooklyn Nets",
           "true_prob": 0.00024,
-          "fair_american": 419765,
+          "fair_american": 415630,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             }
           },
           "best_book": "fanduel",
@@ -668,18 +654,18 @@
         {
           "player": "Milwaukee Bucks",
           "true_prob": 0.00024,
-          "fair_american": 419765,
+          "fair_american": 415630,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             }
           },
           "best_book": "fanduel",
@@ -688,18 +674,18 @@
         {
           "player": "Sacramento Kings",
           "true_prob": 0.00024,
-          "fair_american": 419765,
+          "fair_american": 415630,
           "analytics": null,
           "books": {
             "fanduel": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             },
             "betmgm": {
               "american": 200000,
               "decimal": 2001.0,
-              "ev_pct": -52.34
+              "ev_pct": -51.87
             }
           },
           "best_book": "fanduel",
@@ -709,24 +695,35 @@
       "outlier_summary": [
         {
           "book": "fanduel",
-          "decimal_odds": 2001.0,
-          "american_odds": 200000,
+          "decimal_odds": 1501.0,
+          "american_odds": 150000,
           "median_odds": 1001.0,
           "median_american": 100000,
-          "deviation_pct": 99.9,
+          "deviation_pct": 50.0,
           "direction": "higher",
           "player": "Washington Wizards",
           "book_display": "FanDuel"
         },
         {
           "book": "fanduel",
-          "decimal_odds": 226.0,
-          "american_odds": 22500,
-          "median_odds": 151.0,
-          "median_american": 15000,
-          "deviation_pct": 49.7,
+          "decimal_odds": 251.0,
+          "american_odds": 25000,
+          "median_odds": 201.0,
+          "median_american": 20000,
+          "deviation_pct": 24.9,
           "direction": "higher",
-          "player": "Memphis Grizzlies",
+          "player": "Dallas Mavericks",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 31.0,
+          "american_odds": 3000,
+          "median_odds": 26.0,
+          "median_american": 2500,
+          "deviation_pct": 19.2,
+          "direction": "higher",
+          "player": "Toronto Raptors",
           "book_display": "FanDuel"
         },
         {
@@ -739,12 +736,23 @@
           "direction": "higher",
           "player": "Miami Heat",
           "book_display": "FanDuel"
+        },
+        {
+          "book": "betmgm",
+          "decimal_odds": 36.0,
+          "american_odds": 3500,
+          "median_odds": 31.0,
+          "median_american": 3000,
+          "deviation_pct": 16.1,
+          "direction": "higher",
+          "player": "Portland Trail Blazers",
+          "book_display": "BetMGM"
         }
       ],
       "book_vigs": {
-        "FanDuel": 21.7,
-        "BetRivers": 23.9,
-        "BetOnline": 11.2,
+        "FanDuel": 21.0,
+        "BetRivers": 23.2,
+        "BetOnline": 10.8,
         "BetMGM": 18.8
       },
       "nc_books_available": [
