@@ -4,8 +4,8 @@
   "sport_key": "golf_masters_tournament_winner",
   "sport_group": "golf",
   "event_date": "2027-04-08T11:40:00Z",
-  "days_to_resolution": 115,
-  "generated_at": "2026-12-14 04:01:45",
+  "days_to_resolution": 114,
+  "generated_at": "2026-12-15 10:24:14",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -14,7 +14,7 @@
       "num_nc_books": 3,
       "num_sharp_books": 2,
       "num_players": 74,
-      "min_edge_threshold": 3.42,
+      "min_edge_threshold": 3.41,
       "strong_picks": [
         {
           "player": "Kristoffer Reitan",
@@ -2033,6 +2033,17 @@
         },
         {
           "book": "draftkings",
+          "decimal_odds": 126.0,
+          "american_odds": 12500,
+          "median_odds": 91.0,
+          "median_american": 9000,
+          "deviation_pct": 38.5,
+          "direction": "higher",
+          "player": "Michael Thorbjornsen",
+          "book_display": "DraftKings"
+        },
+        {
+          "book": "draftkings",
           "decimal_odds": 201.0,
           "american_odds": 20000,
           "median_odds": 151.0,
@@ -2043,15 +2054,26 @@
           "book_display": "DraftKings"
         },
         {
-          "book": "draftkings",
-          "decimal_odds": 126.0,
-          "american_odds": 12500,
-          "median_odds": 101.0,
-          "median_american": 10000,
-          "deviation_pct": 24.8,
+          "book": "betmgm",
+          "decimal_odds": 201.0,
+          "american_odds": 20000,
+          "median_odds": 151.0,
+          "median_american": 15000,
+          "deviation_pct": 33.1,
           "direction": "higher",
-          "player": "Michael Thorbjornsen",
-          "book_display": "DraftKings"
+          "player": "Kristoffer Reitan",
+          "book_display": "BetMGM"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 201.0,
+          "american_odds": 20000,
+          "median_odds": 151.0,
+          "median_american": 15000,
+          "deviation_pct": 33.1,
+          "direction": "higher",
+          "player": "Kristoffer Reitan",
+          "book_display": "FanDuel"
         },
         {
           "book": "draftkings",
@@ -2098,17 +2120,6 @@
           "book_display": "DraftKings"
         },
         {
-          "book": "draftkings",
-          "decimal_odds": 181.0,
-          "american_odds": 18000,
-          "median_odds": 151.0,
-          "median_american": 15000,
-          "deviation_pct": 19.9,
-          "direction": "higher",
-          "player": "Harry Hall",
-          "book_display": "DraftKings"
-        },
-        {
           "book": "betmgm",
           "decimal_odds": 151.0,
           "american_odds": 15000,
@@ -2129,27 +2140,16 @@
           "direction": "higher",
           "player": "Aaron Rai",
           "book_display": "FanDuel"
-        },
-        {
-          "book": "draftkings",
-          "decimal_odds": 121.0,
-          "american_odds": 12000,
-          "median_odds": 101.0,
-          "median_american": 10000,
-          "deviation_pct": 19.8,
-          "direction": "higher",
-          "player": "Sungjae Im",
-          "book_display": "DraftKings"
         }
       ],
       "book_vigs": {
         "DraftKings": 69.9,
         "BetOnline": 32.0,
         "LowVig": 32.0,
-        "BetRivers": 65.1,
+        "BetRivers": 54.0,
         "BetMGM": 55.4,
         "FanDuel": 63.2,
-        "Bovada": 42.8
+        "Bovada": 45.1
       },
       "nc_books_available": [
         "FanDuel",
