@@ -4,8 +4,8 @@
   "sport_key": "golf_masters_tournament_winner",
   "sport_group": "golf",
   "event_date": "2027-04-08T11:40:00Z",
-  "days_to_resolution": 111,
-  "generated_at": "2026-12-17 18:08:07",
+  "days_to_resolution": 110,
+  "generated_at": "2026-12-18 17:55:55",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -14,7 +14,7 @@
       "num_nc_books": 3,
       "num_sharp_books": 2,
       "num_players": 75,
-      "min_edge_threshold": 3.37,
+      "min_edge_threshold": 3.36,
       "strong_picks": [
         {
           "player": "Kristoffer Reitan",
@@ -22,10 +22,10 @@
           "book_display": "FanDuel",
           "american_odds": 20000,
           "decimal_odds": 201.0,
-          "fair_american": 15278,
+          "fair_american": 15320,
           "implied_prob": 0.00498,
-          "true_prob": 0.0065,
-          "ev_pct": 30.7,
+          "true_prob": 0.00648,
+          "ev_pct": 30.35,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.04,
           "analytics": null
@@ -36,10 +36,10 @@
           "book_display": "DraftKings",
           "american_odds": 5000,
           "decimal_odds": 51.0,
-          "fair_american": 4240,
+          "fair_american": 4249,
           "implied_prob": 0.01961,
-          "true_prob": 0.02304,
-          "ev_pct": 17.51,
+          "true_prob": 0.02299,
+          "ev_pct": 17.27,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.09,
           "analytics": null
@@ -50,10 +50,10 @@
           "book_display": "FanDuel",
           "american_odds": 6000,
           "decimal_odds": 61.0,
-          "fair_american": 5202,
+          "fair_american": 5213,
           "implied_prob": 0.01639,
-          "true_prob": 0.01886,
-          "ev_pct": 15.05,
+          "true_prob": 0.01882,
+          "ev_pct": 14.81,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.06,
           "analytics": null
@@ -64,10 +64,10 @@
           "book_display": "BetMGM",
           "american_odds": 50000,
           "decimal_odds": 501.0,
-          "fair_american": 44584,
+          "fair_american": 44731,
           "implied_prob": 0.002,
-          "true_prob": 0.00224,
-          "ev_pct": 12.12,
+          "true_prob": 0.00223,
+          "ev_pct": 11.75,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.01,
           "analytics": null
@@ -78,21 +78,35 @@
           "book_display": "BetMGM",
           "american_odds": 40000,
           "decimal_odds": 401.0,
-          "fair_american": 36695,
+          "fair_american": 36813,
           "implied_prob": 0.00249,
-          "true_prob": 0.00272,
-          "ev_pct": 8.98,
+          "true_prob": 0.00271,
+          "ev_pct": 8.63,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.01,
+          "analytics": null
+        },
+        {
+          "player": "Ryan Gerard",
+          "book": "draftkings",
+          "book_display": "DraftKings",
+          "american_odds": 15000,
+          "decimal_odds": 151.0,
+          "fair_american": 13839,
+          "implied_prob": 0.00662,
+          "true_prob": 0.00717,
+          "ev_pct": 8.33,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.01,
           "analytics": null
         }
       ],
       "notable_picks": [],
-      "all_value_count": 5,
+      "all_value_count": 6,
       "odds_table": [
         {
           "player": "Scottie Scheffler",
-          "true_prob": 0.17891,
+          "true_prob": 0.17875,
           "fair_american": 459,
           "analytics": {
             "name": "Scottie Scheffler",
@@ -108,26 +122,26 @@
             "draftkings": {
               "american": 400,
               "decimal": 5.0,
-              "ev_pct": -10.54
+              "ev_pct": -10.63
             },
             "betmgm": {
               "american": 400,
               "decimal": 5.0,
-              "ev_pct": -10.54
+              "ev_pct": -10.63
             },
             "fanduel": {
-              "american": 430,
-              "decimal": 5.3,
-              "ev_pct": -5.18
+              "american": 380,
+              "decimal": 4.8,
+              "ev_pct": -14.2
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
         },
         {
           "player": "Rory McIlroy",
-          "true_prob": 0.08527,
-          "fair_american": 1073,
+          "true_prob": 0.08515,
+          "fair_american": 1074,
           "analytics": {
             "name": "Rory McIlroy",
             "dg_rank": 3,
@@ -142,17 +156,17 @@
             "draftkings": {
               "american": 600,
               "decimal": 7.0,
-              "ev_pct": -40.31
+              "ev_pct": -40.39
             },
             "betmgm": {
               "american": 750,
               "decimal": 8.5,
-              "ev_pct": -27.52
+              "ev_pct": -27.62
             },
             "fanduel": {
               "american": 750,
               "decimal": 8.5,
-              "ev_pct": -27.52
+              "ev_pct": -27.62
             }
           },
           "best_book": "betmgm",
@@ -160,24 +174,24 @@
         },
         {
           "player": "Jon Rahm",
-          "true_prob": 0.05527,
-          "fair_american": 1709,
+          "true_prob": 0.05518,
+          "fair_american": 1712,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 1100,
               "decimal": 12.0,
-              "ev_pct": -33.68
+              "ev_pct": -33.78
             },
             "betmgm": {
               "american": 1400,
               "decimal": 15.0,
-              "ev_pct": -17.09
+              "ev_pct": -17.22
             },
             "fanduel": {
               "american": 1300,
               "decimal": 14.0,
-              "ev_pct": -22.62
+              "ev_pct": -22.74
             }
           },
           "best_book": "betmgm",
@@ -185,8 +199,8 @@
         },
         {
           "player": "Cameron Young",
-          "true_prob": 0.03499,
-          "fair_american": 2758,
+          "true_prob": 0.03493,
+          "fair_american": 2763,
           "analytics": {
             "name": "Cameron Young",
             "dg_rank": 15,
@@ -201,17 +215,17 @@
             "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -33.51
+              "ev_pct": -33.63
             },
             "betmgm": {
               "american": 1600,
               "decimal": 17.0,
-              "ev_pct": -40.51
+              "ev_pct": -40.62
             },
             "fanduel": {
               "american": 1900,
               "decimal": 20.0,
-              "ev_pct": -30.01
+              "ev_pct": -30.14
             }
           },
           "best_book": "fanduel",
@@ -219,24 +233,24 @@
         },
         {
           "player": "Ludvig Aberg",
-          "true_prob": 0.03499,
-          "fair_american": 2758,
+          "true_prob": 0.03493,
+          "fair_american": 2763,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -33.51
+              "ev_pct": -33.63
             },
             "betmgm": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -33.51
+              "ev_pct": -33.63
             },
             "fanduel": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -33.51
+              "ev_pct": -33.63
             }
           },
           "best_book": "draftkings",
@@ -244,8 +258,8 @@
         },
         {
           "player": "Xander Schauffele",
-          "true_prob": 0.0307,
-          "fair_american": 3158,
+          "true_prob": 0.03064,
+          "fair_american": 3164,
           "analytics": {
             "name": "Xander Schauffele",
             "dg_rank": 2,
@@ -260,17 +274,17 @@
             "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -41.68
+              "ev_pct": -41.79
             },
             "betmgm": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -35.54
+              "ev_pct": -35.66
             },
             "fanduel": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -29.4
+              "ev_pct": -29.53
             }
           },
           "best_book": "fanduel",
@@ -278,24 +292,24 @@
         },
         {
           "player": "Bryson DeChambeau",
-          "true_prob": 0.02731,
-          "fair_american": 3561,
+          "true_prob": 0.02726,
+          "fair_american": 3568,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 1800,
               "decimal": 19.0,
-              "ev_pct": -48.11
+              "ev_pct": -48.21
             },
             "betmgm": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -37.18
+              "ev_pct": -37.3
             },
             "fanduel": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -42.64
+              "ev_pct": -42.75
             }
           },
           "best_book": "betmgm",
@@ -303,8 +317,8 @@
         },
         {
           "player": "Collin Morikawa",
-          "true_prob": 0.02731,
-          "fair_american": 3561,
+          "true_prob": 0.02726,
+          "fair_american": 3568,
           "analytics": {
             "name": "Collin Morikawa",
             "dg_rank": 4,
@@ -319,17 +333,17 @@
             "draftkings": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -28.99
+              "ev_pct": -29.12
             },
             "betmgm": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -28.99
+              "ev_pct": -29.12
             },
             "fanduel": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -37.18
+              "ev_pct": -37.3
             }
           },
           "best_book": "draftkings",
@@ -337,24 +351,24 @@
         },
         {
           "player": "Matthew Fitzpatrick",
-          "true_prob": 0.02543,
-          "fair_american": 3832,
+          "true_prob": 0.02538,
+          "fair_american": 3840,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -33.87
+              "ev_pct": -34.0
             },
             "betmgm": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -33.87
+              "ev_pct": -34.0
             },
             "fanduel": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -46.59
+              "ev_pct": -46.7
             }
           },
           "best_book": "draftkings",
@@ -362,24 +376,24 @@
         },
         {
           "player": "Jackson Koivun",
-          "true_prob": 0.02304,
-          "fair_american": 4240,
+          "true_prob": 0.02299,
+          "fair_american": 4249,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": 17.51
+              "ev_pct": 17.27
             },
             "betmgm": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -5.53
+              "ev_pct": -5.72
             },
             "fanduel": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -5.53
+              "ev_pct": -5.72
             }
           },
           "best_book": "draftkings",
@@ -387,24 +401,24 @@
         },
         {
           "player": "Sam Burns",
-          "true_prob": 0.02304,
-          "fair_american": 4240,
+          "true_prob": 0.02299,
+          "fair_american": 4249,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -5.53
+              "ev_pct": -5.72
             },
             "betmgm": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -21.66
+              "ev_pct": -21.82
             },
             "fanduel": {
               "american": 3000,
               "decimal": 31.0,
-              "ev_pct": -28.57
+              "ev_pct": -28.72
             }
           },
           "best_book": "draftkings",
@@ -412,8 +426,8 @@
         },
         {
           "player": "Tommy Fleetwood",
-          "true_prob": 0.02304,
-          "fair_american": 4240,
+          "true_prob": 0.02299,
+          "fair_american": 4249,
           "analytics": {
             "name": "Tommy Fleetwood",
             "dg_rank": 12,
@@ -428,17 +442,17 @@
             "draftkings": {
               "american": 2200,
               "decimal": 23.0,
-              "ev_pct": -47.01
+              "ev_pct": -47.11
             },
             "betmgm": {
               "american": 2500,
               "decimal": 26.0,
-              "ev_pct": -40.09
+              "ev_pct": -40.21
             },
             "fanduel": {
               "american": 2000,
               "decimal": 21.0,
-              "ev_pct": -51.61
+              "ev_pct": -51.71
             }
           },
           "best_book": "betmgm",
@@ -446,24 +460,24 @@
         },
         {
           "player": "Joaquin Niemann",
-          "true_prob": 0.01886,
-          "fair_american": 5202,
+          "true_prob": 0.01882,
+          "fair_american": 5213,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -22.67
+              "ev_pct": -22.83
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -3.81
+              "ev_pct": -4.01
             },
             "fanduel": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": 15.05
+              "ev_pct": 14.81
             }
           },
           "best_book": "fanduel",
@@ -471,24 +485,24 @@
         },
         {
           "player": "Christopher Gotterup",
-          "true_prob": 0.01668,
-          "fair_american": 5896,
+          "true_prob": 0.01664,
+          "fair_american": 5909,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -39.96
+              "ev_pct": -40.09
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -14.94
+              "ev_pct": -15.13
             },
             "fanduel": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -31.62
+              "ev_pct": -31.77
             }
           },
           "best_book": "betmgm",
@@ -496,24 +510,24 @@
         },
         {
           "player": "Patrick Reed",
-          "true_prob": 0.01668,
-          "fair_american": 5896,
+          "true_prob": 0.01664,
+          "fair_american": 5909,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -31.62
+              "ev_pct": -31.77
             },
             "betmgm": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -23.28
+              "ev_pct": -23.45
             },
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -39.96
+              "ev_pct": -40.09
             }
           },
           "best_book": "betmgm",
@@ -521,8 +535,8 @@
         },
         {
           "player": "Wyndham Clark",
-          "true_prob": 0.01668,
-          "fair_american": 5896,
+          "true_prob": 0.01664,
+          "fair_american": 5909,
           "analytics": {
             "name": "Wyndham Clark",
             "dg_rank": 9,
@@ -537,17 +551,17 @@
             "draftkings": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -39.96
+              "ev_pct": -40.09
             },
             "betmgm": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -43.3
+              "ev_pct": -43.42
             },
             "fanduel": {
               "american": 3000,
               "decimal": 31.0,
-              "ev_pct": -48.3
+              "ev_pct": -48.41
             }
           },
           "best_book": "draftkings",
@@ -555,8 +569,8 @@
         },
         {
           "player": "Hideki Matsuyama",
-          "true_prob": 0.01494,
-          "fair_american": 6595,
+          "true_prob": 0.0149,
+          "fair_american": 6611,
           "analytics": {
             "name": "Hideki Matsuyama",
             "dg_rank": 5,
@@ -571,17 +585,17 @@
             "draftkings": {
               "american": 3000,
               "decimal": 31.0,
-              "ev_pct": -53.7
+              "ev_pct": -53.8
             },
             "betmgm": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -49.22
+              "ev_pct": -49.33
             },
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -46.23
+              "ev_pct": -46.35
             }
           },
           "best_book": "fanduel",
@@ -589,24 +603,24 @@
         },
         {
           "player": "Justin Rose",
-          "true_prob": 0.01494,
-          "fair_american": 6595,
+          "true_prob": 0.0149,
+          "fair_american": 6611,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -38.76
+              "ev_pct": -38.9
             },
             "betmgm": {
               "american": 2800,
               "decimal": 29.0,
-              "ev_pct": -56.69
+              "ev_pct": -56.78
             },
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -46.23
+              "ev_pct": -46.35
             }
           },
           "best_book": "draftkings",
@@ -614,24 +628,24 @@
         },
         {
           "player": "Tyrrell Hatton",
-          "true_prob": 0.01494,
-          "fair_american": 6595,
+          "true_prob": 0.0149,
+          "fair_american": 6611,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -23.83
+              "ev_pct": -24.0
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -23.83
+              "ev_pct": -24.0
             },
             "fanduel": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -49.22
+              "ev_pct": -49.33
             }
           },
           "best_book": "draftkings",
@@ -639,8 +653,8 @@
         },
         {
           "player": "Viktor Hovland",
-          "true_prob": 0.01351,
-          "fair_american": 7300,
+          "true_prob": 0.01348,
+          "fair_american": 7317,
           "analytics": {
             "name": "Viktor Hovland",
             "dg_rank": 7,
@@ -655,17 +669,17 @@
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -44.59
+              "ev_pct": -44.72
             },
             "betmgm": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -54.05
+              "ev_pct": -54.16
             },
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -51.35
+              "ev_pct": -51.46
             }
           },
           "best_book": "draftkings",
@@ -673,24 +687,24 @@
         },
         {
           "player": "Brooks Koepka",
-          "true_prob": 0.01233,
-          "fair_american": 8008,
+          "true_prob": 0.0123,
+          "fair_american": 8027,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -49.43
+              "ev_pct": -49.55
             },
             "betmgm": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -49.43
+              "ev_pct": -49.55
             },
             "fanduel": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -55.6
+              "ev_pct": -55.71
             }
           },
           "best_book": "draftkings",
@@ -698,8 +712,8 @@
         },
         {
           "player": "Justin Thomas",
-          "true_prob": 0.01134,
-          "fair_american": 8721,
+          "true_prob": 0.01131,
+          "fair_american": 8742,
           "analytics": {
             "name": "Justin Thomas",
             "dg_rank": 11,
@@ -714,17 +728,17 @@
             "draftkings": {
               "american": 3500,
               "decimal": 36.0,
-              "ev_pct": -59.19
+              "ev_pct": -59.29
             },
             "betmgm": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -47.85
+              "ev_pct": -47.98
             },
             "fanduel": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -53.52
+              "ev_pct": -53.63
             }
           },
           "best_book": "betmgm",
@@ -732,8 +746,8 @@
         },
         {
           "player": "Patrick Cantlay",
-          "true_prob": 0.01134,
-          "fair_american": 8721,
+          "true_prob": 0.01131,
+          "fair_american": 8742,
           "analytics": {
             "name": "Patrick Cantlay",
             "dg_rank": 6,
@@ -748,17 +762,17 @@
             "draftkings": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -30.84
+              "ev_pct": -31.01
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -42.18
+              "ev_pct": -42.32
             },
             "fanduel": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -30.84
+              "ev_pct": -31.01
             }
           },
           "best_book": "draftkings",
@@ -766,24 +780,24 @@
         },
         {
           "player": "Jordan Spieth",
-          "true_prob": 0.01049,
-          "fair_american": 9437,
+          "true_prob": 0.01046,
+          "fair_american": 9460,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 3300,
               "decimal": 34.0,
-              "ev_pct": -64.35
+              "ev_pct": -64.44
             },
             "betmgm": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -57.01
+              "ev_pct": -57.12
             },
             "fanduel": {
               "american": 4000,
               "decimal": 41.0,
-              "ev_pct": -57.01
+              "ev_pct": -57.12
             }
           },
           "best_book": "betmgm",
@@ -791,24 +805,24 @@
         },
         {
           "player": "Min Woo Lee",
-          "true_prob": 0.01049,
-          "fair_american": 9437,
+          "true_prob": 0.01046,
+          "fair_american": 9460,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -51.77
+              "ev_pct": -51.89
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -46.52
+              "ev_pct": -46.66
             },
             "fanduel": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -51.77
+              "ev_pct": -51.89
             }
           },
           "best_book": "betmgm",
@@ -816,8 +830,8 @@
         },
         {
           "player": "Russell Henley",
-          "true_prob": 0.01049,
-          "fair_american": 9437,
+          "true_prob": 0.01046,
+          "fair_american": 9460,
           "analytics": {
             "name": "Russell Henley",
             "dg_rank": 20,
@@ -832,17 +846,17 @@
             "draftkings": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -46.52
+              "ev_pct": -46.66
             },
             "betmgm": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -51.77
+              "ev_pct": -51.89
             },
             "fanduel": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -51.77
+              "ev_pct": -51.89
             }
           },
           "best_book": "draftkings",
@@ -850,24 +864,24 @@
         },
         {
           "player": "Si Woo Kim",
-          "true_prob": 0.01049,
-          "fair_american": 9437,
+          "true_prob": 0.01046,
+          "fair_american": 9460,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -36.04
+              "ev_pct": -36.2
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -29.75
+              "ev_pct": -29.92
             },
             "fanduel": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -36.04
+              "ev_pct": -36.2
             }
           },
           "best_book": "betmgm",
@@ -875,24 +889,24 @@
         },
         {
           "player": "Jake Knapp",
-          "true_prob": 0.00911,
-          "fair_american": 10880,
+          "true_prob": 0.00908,
+          "fair_american": 10908,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 6500,
               "decimal": 66.0,
-              "ev_pct": -39.89
+              "ev_pct": -40.04
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -53.55
+              "ev_pct": -53.67
             },
             "fanduel": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -44.44
+              "ev_pct": -44.58
             }
           },
           "best_book": "draftkings",
@@ -900,24 +914,24 @@
         },
         {
           "player": "Michael Brennan",
-          "true_prob": 0.00911,
-          "fair_american": 10880,
+          "true_prob": 0.00908,
+          "fair_american": 10908,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 7400,
               "decimal": 75.0,
-              "ev_pct": -31.69
+              "ev_pct": -31.87
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -38.98
+              "ev_pct": -39.13
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -26.23
+              "ev_pct": -26.42
             }
           },
           "best_book": "fanduel",
@@ -925,24 +939,24 @@
         },
         {
           "player": "Robert MacIntyre",
-          "true_prob": 0.00911,
-          "fair_american": 10880,
+          "true_prob": 0.00908,
+          "fair_american": 10908,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -58.11
+              "ev_pct": -58.21
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -53.55
+              "ev_pct": -53.67
             },
             "fanduel": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -58.11
+              "ev_pct": -58.21
             }
           },
           "best_book": "betmgm",
@@ -950,24 +964,24 @@
         },
         {
           "player": "Adam Scott",
-          "true_prob": 0.00804,
-          "fair_american": 12335,
+          "true_prob": 0.00802,
+          "fair_american": 12368,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -50.95
+              "ev_pct": -51.07
             },
             "betmgm": {
               "american": 9000,
               "decimal": 91.0,
-              "ev_pct": -26.82
+              "ev_pct": -27.01
             },
             "fanduel": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -50.95
+              "ev_pct": -51.07
             }
           },
           "best_book": "betmgm",
@@ -975,14 +989,14 @@
         },
         {
           "player": "Michael Thorbjornsen",
-          "true_prob": 0.00804,
-          "fair_american": 12335,
+          "true_prob": 0.00802,
+          "fair_american": 12368,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": 1.32
+              "ev_pct": 1.06
             }
           },
           "best_book": "draftkings",
@@ -990,8 +1004,8 @@
         },
         {
           "player": "Akshay Bhatia",
-          "true_prob": 0.00719,
-          "fair_american": 13802,
+          "true_prob": 0.00717,
+          "fair_american": 13839,
           "analytics": {
             "name": "Akshay Bhatia",
             "dg_rank": 18,
@@ -1006,17 +1020,17 @@
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             },
             "betmgm": {
               "american": 6000,
               "decimal": 61.0,
-              "ev_pct": -56.12
+              "ev_pct": -56.24
             },
             "fanduel": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -63.31
+              "ev_pct": -63.41
             }
           },
           "best_book": "draftkings",
@@ -1024,19 +1038,19 @@
         },
         {
           "player": "Eugenio Lopez Chacarra",
-          "true_prob": 0.00719,
-          "fair_american": 13802,
+          "true_prob": 0.00717,
+          "fair_american": 13839,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             }
           },
           "best_book": "draftkings",
@@ -1044,24 +1058,24 @@
         },
         {
           "player": "J.J. Spaun",
-          "true_prob": 0.00719,
-          "fair_american": 13802,
+          "true_prob": 0.00717,
+          "fair_american": 13839,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 7000,
               "decimal": 71.0,
-              "ev_pct": -48.93
+              "ev_pct": -49.06
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             }
           },
           "best_book": "betmgm",
@@ -1069,44 +1083,69 @@
         },
         {
           "player": "Jacob Bridgeman",
-          "true_prob": 0.00719,
-          "fair_american": 13802,
+          "true_prob": 0.00717,
+          "fair_american": 13839,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 7000,
               "decimal": 71.0,
-              "ev_pct": -48.93
+              "ev_pct": -49.06
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -41.73
+              "ev_pct": -41.89
             },
             "fanduel": {
               "american": 7000,
               "decimal": 71.0,
-              "ev_pct": -48.93
+              "ev_pct": -49.06
             }
           },
           "best_book": "betmgm",
           "best_book_display": "BetMGM"
         },
         {
+          "player": "Ryan Gerard",
+          "true_prob": 0.00717,
+          "fair_american": 13839,
+          "analytics": null,
+          "books": {
+            "draftkings": {
+              "american": 15000,
+              "decimal": 151.0,
+              "ev_pct": 8.33
+            },
+            "betmgm": {
+              "american": 10000,
+              "decimal": 101.0,
+              "ev_pct": -27.54
+            },
+            "fanduel": {
+              "american": 12500,
+              "decimal": 126.0,
+              "ev_pct": -9.61
+            }
+          },
+          "best_book": "draftkings",
+          "best_book_display": "DraftKings"
+        },
+        {
           "player": "Joohyung Kim",
-          "true_prob": 0.0065,
-          "fair_american": 15278,
+          "true_prob": 0.00648,
+          "fair_american": 15320,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -47.33
+              "ev_pct": -47.47
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -56.43
+              "ev_pct": -56.55
             }
           },
           "best_book": "draftkings",
@@ -1114,24 +1153,24 @@
         },
         {
           "player": "Kristoffer Reitan",
-          "true_prob": 0.0065,
-          "fair_american": 15278,
+          "true_prob": 0.00648,
+          "fair_american": 15320,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -21.32
+              "ev_pct": -21.53
             },
             "betmgm": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": 30.7
+              "ev_pct": 30.35
             },
             "fanduel": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": 30.7
+              "ev_pct": 30.35
             }
           },
           "best_book": "betmgm",
@@ -1139,8 +1178,8 @@
         },
         {
           "player": "Shane Lowry",
-          "true_prob": 0.0065,
-          "fair_american": 15278,
+          "true_prob": 0.00648,
+          "fair_american": 15320,
           "analytics": {
             "name": "Shane Lowry",
             "dg_rank": 13,
@@ -1155,17 +1194,17 @@
             "draftkings": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -66.84
+              "ev_pct": -66.93
             },
             "betmgm": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -66.84
+              "ev_pct": -66.93
             },
             "fanduel": {
               "american": 4500,
               "decimal": 46.0,
-              "ev_pct": -70.09
+              "ev_pct": -70.17
             }
           },
           "best_book": "draftkings",
@@ -1173,24 +1212,24 @@
         },
         {
           "player": "Aaron Rai",
-          "true_prob": 0.00568,
-          "fair_american": 17510,
+          "true_prob": 0.00566,
+          "fair_american": 17560,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -31.29
+              "ev_pct": -31.48
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -14.26
+              "ev_pct": -14.49
             },
             "fanduel": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -14.26
+              "ev_pct": -14.49
             }
           },
           "best_book": "betmgm",
@@ -1198,14 +1237,14 @@
         },
         {
           "player": "David Puig",
-          "true_prob": 0.00568,
-          "fair_american": 17510,
+          "true_prob": 0.00566,
+          "fair_american": 17560,
           "analytics": null,
           "books": {
             "betmgm": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -28.45
+              "ev_pct": -28.65
             }
           },
           "best_book": "betmgm",
@@ -1213,24 +1252,24 @@
         },
         {
           "player": "Marco Penge",
-          "true_prob": 0.00568,
-          "fair_american": 17510,
+          "true_prob": 0.00566,
+          "fair_american": 17560,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 14000,
               "decimal": 141.0,
-              "ev_pct": -19.93
+              "ev_pct": -20.16
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -54.0
+              "ev_pct": -54.13
             },
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -42.65
+              "ev_pct": -42.81
             }
           },
           "best_book": "draftkings",
@@ -1238,39 +1277,14 @@
         },
         {
           "player": "Blades Brown",
-          "true_prob": 0.00523,
-          "fair_american": 19009,
+          "true_prob": 0.00522,
+          "fair_american": 19063,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 11000,
               "decimal": 111.0,
-              "ev_pct": -41.91
-            }
-          },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
-        },
-        {
-          "player": "Ryan Gerard",
-          "true_prob": 0.00523,
-          "fair_american": 19009,
-          "analytics": null,
-          "books": {
-            "draftkings": {
-              "american": 15000,
-              "decimal": 151.0,
-              "ev_pct": -20.98
-            },
-            "betmgm": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -47.15
-            },
-            "fanduel": {
-              "american": 12500,
-              "decimal": 126.0,
-              "ev_pct": -34.06
+              "ev_pct": -42.08
             }
           },
           "best_book": "draftkings",
@@ -1278,14 +1292,14 @@
         },
         {
           "player": "Alex Fitzpatrick",
-          "true_prob": 0.00468,
-          "fair_american": 21271,
+          "true_prob": 0.00467,
+          "fair_american": 21333,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 9000,
               "decimal": 91.0,
-              "ev_pct": -57.42
+              "ev_pct": -57.54
             }
           },
           "best_book": "draftkings",
@@ -1293,19 +1307,19 @@
         },
         {
           "player": "Austin Smotherman",
-          "true_prob": 0.00468,
-          "fair_american": 21271,
+          "true_prob": 0.00467,
+          "fair_american": 21333,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -5.95
+              "ev_pct": -6.22
             },
             "betmgm": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -41.04
+              "ev_pct": -41.21
             }
           },
           "best_book": "draftkings",
@@ -1313,8 +1327,8 @@
         },
         {
           "player": "Keegan Bradley",
-          "true_prob": 0.00468,
-          "fair_american": 21271,
+          "true_prob": 0.00467,
+          "fair_american": 21333,
           "analytics": {
             "name": "Keegan Bradley",
             "dg_rank": 21,
@@ -1329,17 +1343,17 @@
             "draftkings": {
               "american": 13500,
               "decimal": 136.0,
-              "ev_pct": -36.36
+              "ev_pct": -36.55
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -29.34
+              "ev_pct": -29.55
             },
             "fanduel": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -41.04
+              "ev_pct": -41.21
             }
           },
           "best_book": "betmgm",
@@ -1347,24 +1361,24 @@
         },
         {
           "player": "Kurt Kitayama",
-          "true_prob": 0.00468,
-          "fair_american": 21271,
+          "true_prob": 0.00467,
+          "fair_american": 21333,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -52.74
+              "ev_pct": -52.88
             },
             "betmgm": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -41.04
+              "ev_pct": -41.21
             },
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -52.74
+              "ev_pct": -52.88
             }
           },
           "best_book": "betmgm",
@@ -1372,24 +1386,24 @@
         },
         {
           "player": "Ryan Fox",
-          "true_prob": 0.00468,
-          "fair_american": 21271,
+          "true_prob": 0.00467,
+          "fair_american": 21333,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 16000,
               "decimal": 161.0,
-              "ev_pct": -24.66
+              "ev_pct": -24.88
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -62.1
+              "ev_pct": -62.21
             },
             "fanduel": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -29.34
+              "ev_pct": -29.55
             }
           },
           "best_book": "draftkings",
@@ -1397,8 +1411,8 @@
         },
         {
           "player": "Sepp Straka",
-          "true_prob": 0.00423,
-          "fair_american": 23548,
+          "true_prob": 0.00422,
+          "fair_american": 23618,
           "analytics": {
             "name": "Sepp Straka",
             "dg_rank": 24,
@@ -1413,17 +1427,17 @@
             "draftkings": {
               "american": 9000,
               "decimal": 91.0,
-              "ev_pct": -61.52
+              "ev_pct": -61.63
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -65.75
+              "ev_pct": -65.85
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -65.75
+              "ev_pct": -65.85
             }
           },
           "best_book": "draftkings",
@@ -1431,8 +1445,8 @@
         },
         {
           "player": "Sungjae Im",
-          "true_prob": 0.00423,
-          "fair_american": 23548,
+          "true_prob": 0.00422,
+          "fair_american": 23618,
           "analytics": {
             "name": "Sungjae Im",
             "dg_rank": 17,
@@ -1447,17 +1461,17 @@
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -48.83
+              "ev_pct": -48.98
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -65.75
+              "ev_pct": -65.85
             },
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -57.29
+              "ev_pct": -57.42
             }
           },
           "best_book": "draftkings",
@@ -1465,19 +1479,19 @@
         },
         {
           "player": "Alex Smalley",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -40.02
+              "ev_pct": -40.2
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -40.02
+              "ev_pct": -40.2
             }
           },
           "best_book": "draftkings",
@@ -1485,24 +1499,24 @@
         },
         {
           "player": "Ben Griffin",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             }
           },
           "best_book": "draftkings",
@@ -1510,24 +1524,24 @@
         },
         {
           "player": "Cameron Smith",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -51.94
+              "ev_pct": -52.08
             },
             "betmgm": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -49.95
+              "ev_pct": -50.1
             },
             "fanduel": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -49.95
+              "ev_pct": -50.1
             }
           },
           "best_book": "betmgm",
@@ -1535,24 +1549,24 @@
         },
         {
           "player": "Gary Woodland",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -51.94
+              "ev_pct": -52.08
             },
             "betmgm": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -49.95
+              "ev_pct": -50.1
             },
             "fanduel": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -49.95
+              "ev_pct": -50.1
             }
           },
           "best_book": "betmgm",
@@ -1560,24 +1574,24 @@
         },
         {
           "player": "Harris English",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -59.88
+              "ev_pct": -60.0
             },
             "betmgm": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -59.88
+              "ev_pct": -60.0
             },
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -59.88
+              "ev_pct": -60.0
             }
           },
           "best_book": "draftkings",
@@ -1585,24 +1599,24 @@
         },
         {
           "player": "Jason Day",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "betmgm": {
               "american": 6600,
               "decimal": 67.0,
-              "ev_pct": -73.39
+              "ev_pct": -73.46
             },
             "fanduel": {
               "american": 5000,
               "decimal": 51.0,
-              "ev_pct": -79.74
+              "ev_pct": -79.8
             }
           },
           "best_book": "draftkings",
@@ -1610,24 +1624,24 @@
         },
         {
           "player": "Maverick McNealy",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             }
           },
           "best_book": "draftkings",
@@ -1635,8 +1649,8 @@
         },
         {
           "player": "Max Homa",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": {
             "name": "Max Homa",
             "dg_rank": 23,
@@ -1651,17 +1665,17 @@
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -51.94
+              "ev_pct": -52.08
             },
             "betmgm": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -59.88
+              "ev_pct": -60.0
             },
             "fanduel": {
               "american": 10000,
               "decimal": 101.0,
-              "ev_pct": -59.88
+              "ev_pct": -60.0
             }
           },
           "best_book": "draftkings",
@@ -1669,24 +1683,24 @@
         },
         {
           "player": "Nicolai Hojgaard",
-          "true_prob": 0.00397,
-          "fair_american": 25075,
+          "true_prob": 0.00396,
+          "fair_american": 25150,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 7400,
               "decimal": 75.0,
-              "ev_pct": -70.21
+              "ev_pct": -70.3
             },
             "betmgm": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -67.82
+              "ev_pct": -67.92
             }
           },
           "best_book": "betmgm",
@@ -1694,24 +1708,24 @@
         },
         {
           "player": "Alexander Noren",
-          "true_prob": 0.00345,
-          "fair_american": 28916,
+          "true_prob": 0.00344,
+          "fair_american": 29005,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -47.96
+              "ev_pct": -48.12
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -47.96
+              "ev_pct": -48.12
             },
             "fanduel": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -47.96
+              "ev_pct": -48.12
             }
           },
           "best_book": "draftkings",
@@ -1719,24 +1733,24 @@
         },
         {
           "player": "Tiger Woods",
-          "true_prob": 0.00345,
-          "fair_american": 28916,
+          "true_prob": 0.00344,
+          "fair_american": 29005,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 18000,
               "decimal": 181.0,
-              "ev_pct": -37.62
+              "ev_pct": -37.81
             },
             "betmgm": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -30.73
+              "ev_pct": -30.94
             },
             "fanduel": {
               "american": 8000,
               "decimal": 81.0,
-              "ev_pct": -72.08
+              "ev_pct": -72.17
             }
           },
           "best_book": "betmgm",
@@ -1744,8 +1758,8 @@
         },
         {
           "player": "Brian Harman",
-          "true_prob": 0.00304,
-          "fair_american": 32791,
+          "true_prob": 0.00303,
+          "fair_american": 32894,
           "analytics": {
             "name": "Brian Harman",
             "dg_rank": 19,
@@ -1760,17 +1774,17 @@
             "draftkings": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -38.89
+              "ev_pct": -39.08
             },
             "betmgm": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -38.89
+              "ev_pct": -39.08
             },
             "fanduel": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -38.89
+              "ev_pct": -39.08
             }
           },
           "best_book": "draftkings",
@@ -1778,14 +1792,14 @@
         },
         {
           "player": "J.T. Poston",
-          "true_prob": 0.00304,
-          "fair_american": 32791,
+          "true_prob": 0.00303,
+          "fair_american": 32894,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -63.21
+              "ev_pct": -63.33
             }
           },
           "best_book": "draftkings",
@@ -1793,24 +1807,24 @@
         },
         {
           "player": "Andrew Novak",
-          "true_prob": 0.00272,
-          "fair_american": 36695,
+          "true_prob": 0.00271,
+          "fair_american": 36813,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -31.79
+              "ev_pct": -32.0
             },
             "betmgm": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -31.79
+              "ev_pct": -32.0
             },
             "fanduel": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -31.79
+              "ev_pct": -32.0
             }
           },
           "best_book": "draftkings",
@@ -1818,19 +1832,19 @@
         },
         {
           "player": "Bud Cauley",
-          "true_prob": 0.00272,
-          "fair_american": 36695,
+          "true_prob": 0.00271,
+          "fair_american": 36813,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 12000,
               "decimal": 121.0,
-              "ev_pct": -67.12
+              "ev_pct": -67.22
             },
             "betmgm": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -45.37
+              "ev_pct": -45.55
             }
           },
           "best_book": "betmgm",
@@ -1838,24 +1852,24 @@
         },
         {
           "player": "Harry Hall",
-          "true_prob": 0.00272,
-          "fair_american": 36695,
+          "true_prob": 0.00271,
+          "fair_american": 36813,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 18000,
               "decimal": 181.0,
-              "ev_pct": -50.81
+              "ev_pct": -50.97
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -58.96
+              "ev_pct": -59.09
             },
             "fanduel": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -58.96
+              "ev_pct": -59.09
             }
           },
           "best_book": "draftkings",
@@ -1863,19 +1877,19 @@
         },
         {
           "player": "Matti Schmid",
-          "true_prob": 0.00272,
-          "fair_american": 36695,
+          "true_prob": 0.00271,
+          "fair_american": 36813,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -31.79
+              "ev_pct": -32.0
             },
             "betmgm": {
               "american": 40000,
               "decimal": 401.0,
-              "ev_pct": 8.98
+              "ev_pct": 8.63
             }
           },
           "best_book": "betmgm",
@@ -1883,24 +1897,24 @@
         },
         {
           "player": "Casey Jarvis",
-          "true_prob": 0.00246,
-          "fair_american": 40627,
+          "true_prob": 0.00245,
+          "fair_american": 40759,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -50.65
+              "ev_pct": -50.81
             },
             "betmgm": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -38.37
+              "ev_pct": -38.57
             },
             "fanduel": {
               "american": 12500,
               "decimal": 126.0,
-              "ev_pct": -69.06
+              "ev_pct": -69.16
             }
           },
           "best_book": "betmgm",
@@ -1908,24 +1922,24 @@
         },
         {
           "player": "Dustin Johnson",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -66.21
+              "ev_pct": -66.32
             },
             "betmgm": {
               "american": 15000,
               "decimal": 151.0,
-              "ev_pct": -66.21
+              "ev_pct": -66.32
             },
             "fanduel": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -55.02
+              "ev_pct": -55.16
             }
           },
           "best_book": "fanduel",
@@ -1933,14 +1947,14 @@
         },
         {
           "player": "Grant Forrest",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "betmgm": {
               "american": 30000,
               "decimal": 301.0,
-              "ev_pct": -32.64
+              "ev_pct": -32.86
             }
           },
           "best_book": "betmgm",
@@ -1948,14 +1962,14 @@
         },
         {
           "player": "John Catlin",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "betmgm": {
               "american": 50000,
               "decimal": 501.0,
-              "ev_pct": 12.12
+              "ev_pct": 11.75
             }
           },
           "best_book": "betmgm",
@@ -1963,14 +1977,14 @@
         },
         {
           "player": "Keith Mitchell",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -55.02
+              "ev_pct": -55.16
             }
           },
           "best_book": "draftkings",
@@ -1978,24 +1992,24 @@
         },
         {
           "player": "Sergio Garcia",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "draftkings": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -55.02
+              "ev_pct": -55.16
             },
             "betmgm": {
               "american": 25000,
               "decimal": 251.0,
-              "ev_pct": -43.83
+              "ev_pct": -44.01
             },
             "fanduel": {
               "american": 20000,
               "decimal": 201.0,
-              "ev_pct": -55.02
+              "ev_pct": -55.16
             }
           },
           "best_book": "betmgm",
@@ -2003,14 +2017,14 @@
         },
         {
           "player": "Yusaku Hosono",
-          "true_prob": 0.00224,
-          "fair_american": 44584,
+          "true_prob": 0.00223,
+          "fair_american": 44731,
           "analytics": null,
           "books": {
             "betmgm": {
               "american": 30000,
               "decimal": 301.0,
-              "ev_pct": -32.64
+              "ev_pct": -32.86
             }
           },
           "best_book": "betmgm",
@@ -2028,6 +2042,17 @@
           "direction": "higher",
           "player": "Matti Schmid",
           "book_display": "BetMGM"
+        },
+        {
+          "book": "draftkings",
+          "decimal_odds": 151.0,
+          "american_odds": 15000,
+          "median_odds": 101.0,
+          "median_american": 10000,
+          "deviation_pct": 49.5,
+          "direction": "higher",
+          "player": "Ryan Gerard",
+          "book_display": "DraftKings"
         },
         {
           "book": "fanduel",
@@ -2093,6 +2118,17 @@
           "deviation_pct": 33.1,
           "direction": "higher",
           "player": "Kristoffer Reitan",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 126.0,
+          "american_odds": 12500,
+          "median_odds": 101.0,
+          "median_american": 10000,
+          "deviation_pct": 24.8,
+          "direction": "higher",
+          "player": "Ryan Gerard",
           "book_display": "FanDuel"
         },
         {
@@ -2164,11 +2200,11 @@
       ],
       "book_vigs": {
         "DraftKings": 69.9,
-        "BetOnline": 30.5,
-        "LowVig": 30.5,
+        "BetOnline": 30.7,
+        "LowVig": 30.7,
         "BetRivers": 54.5,
         "BetMGM": 62.0,
-        "FanDuel": 60.8,
+        "FanDuel": 62.8,
         "Bovada": 45.2
       },
       "nc_books_available": [
