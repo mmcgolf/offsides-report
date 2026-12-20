@@ -4,8 +4,8 @@
   "sport_key": "golf_masters_tournament_winner",
   "sport_group": "golf",
   "event_date": "2027-04-08T11:40:00Z",
-  "days_to_resolution": 109,
-  "generated_at": "2026-12-19 17:24:09",
+  "days_to_resolution": 108,
+  "generated_at": "2026-12-20 17:33:34",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -14,7 +14,7 @@
       "num_nc_books": 3,
       "num_sharp_books": 2,
       "num_players": 75,
-      "min_edge_threshold": 3.34,
+      "min_edge_threshold": 3.33,
       "strong_picks": [
         {
           "player": "Kristoffer Reitan",
@@ -42,20 +42,6 @@
           "ev_pct": 17.27,
           "value_tier": "STRONG VALUE",
           "kelly_pct": 0.09,
-          "analytics": null
-        },
-        {
-          "player": "Joaquin Niemann",
-          "book": "fanduel",
-          "book_display": "FanDuel",
-          "american_odds": 6000,
-          "decimal_odds": 61.0,
-          "fair_american": 5213,
-          "implied_prob": 0.01639,
-          "true_prob": 0.01882,
-          "ev_pct": 14.81,
-          "value_tier": "STRONG VALUE",
-          "kelly_pct": 0.06,
           "analytics": null
         },
         {
@@ -102,7 +88,7 @@
         }
       ],
       "notable_picks": [],
-      "all_value_count": 6,
+      "all_value_count": 5,
       "odds_table": [
         {
           "player": "Scottie Scheffler",
@@ -475,13 +461,13 @@
               "ev_pct": -4.01
             },
             "fanduel": {
-              "american": 6000,
-              "decimal": 61.0,
-              "ev_pct": 14.81
+              "american": 5000,
+              "decimal": 51.0,
+              "ev_pct": -4.01
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Christopher Gotterup",
@@ -2055,17 +2041,6 @@
           "book_display": "DraftKings"
         },
         {
-          "book": "fanduel",
-          "decimal_odds": 61.0,
-          "american_odds": 6000,
-          "median_odds": 41.0,
-          "median_american": 4000,
-          "deviation_pct": 48.8,
-          "direction": "higher",
-          "player": "Joaquin Niemann",
-          "book_display": "FanDuel"
-        },
-        {
           "book": "draftkings",
           "decimal_odds": 141.0,
           "american_odds": 14000,
@@ -2154,6 +2129,17 @@
           "book_display": "BetMGM"
         },
         {
+          "book": "fanduel",
+          "decimal_odds": 51.0,
+          "american_odds": 5000,
+          "median_odds": 41.0,
+          "median_american": 4000,
+          "deviation_pct": 24.4,
+          "direction": "higher",
+          "player": "Joaquin Niemann",
+          "book_display": "FanDuel"
+        },
+        {
           "book": "draftkings",
           "decimal_odds": 81.0,
           "american_odds": 8000,
@@ -2204,7 +2190,7 @@
         "LowVig": 30.7,
         "BetRivers": 54.5,
         "BetMGM": 62.0,
-        "FanDuel": 62.8,
+        "FanDuel": 63.1,
         "Bovada": 45.7
       },
       "nc_books_available": [
