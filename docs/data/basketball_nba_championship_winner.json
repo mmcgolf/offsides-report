@@ -4,8 +4,8 @@
   "sport_key": "basketball_nba_championship_winner",
   "sport_group": "nba",
   "event_date": "2027-06-19T00:40:00Z",
-  "days_to_resolution": 178,
-  "generated_at": "2026-12-22 19:44:54",
+  "days_to_resolution": 177,
+  "generated_at": "2026-12-23 19:23:33",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -14,23 +14,9 @@
       "num_nc_books": 2,
       "num_sharp_books": 1,
       "num_players": 30,
-      "min_edge_threshold": 4.19,
+      "min_edge_threshold": 4.18,
       "strong_picks": [],
       "notable_picks": [
-        {
-          "player": "Minnesota Timberwolves",
-          "book": "fanduel",
-          "book_display": "FanDuel",
-          "american_odds": 1200,
-          "decimal_odds": 13.0,
-          "fair_american": 1117,
-          "implied_prob": 0.07692,
-          "true_prob": 0.08219,
-          "ev_pct": 6.84,
-          "value_tier": "Notable Value",
-          "kelly_pct": 0.14,
-          "analytics": null
-        },
         {
           "player": "Oklahoma City Thunder",
           "book": "betmgm",
@@ -46,7 +32,7 @@
           "analytics": null
         }
       ],
-      "all_value_count": 2,
+      "all_value_count": 1,
       "odds_table": [
         {
           "player": "San Antonio Spurs",
@@ -115,9 +101,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1200,
-              "decimal": 13.0,
-              "ev_pct": 6.84
+              "american": 1100,
+              "decimal": 12.0,
+              "ev_pct": -1.38
             },
             "betmgm": {
               "american": 1100,
@@ -135,9 +121,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 950,
-              "decimal": 10.5,
-              "ev_pct": -27.49
+              "american": 900,
+              "decimal": 10.0,
+              "ev_pct": -30.94
             },
             "betmgm": {
               "american": 1000,
@@ -175,9 +161,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1500,
-              "decimal": 16.0,
-              "ev_pct": -11.01
+              "american": 1600,
+              "decimal": 17.0,
+              "ev_pct": -5.45
             },
             "betmgm": {
               "american": 1800,
@@ -255,9 +241,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 2700,
-              "decimal": 28.0,
-              "ev_pct": -29.0
+              "american": 2500,
+              "decimal": 26.0,
+              "ev_pct": -34.07
             },
             "betmgm": {
               "american": 3000,
@@ -295,9 +281,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 3000,
-              "decimal": 31.0,
-              "ev_pct": -21.39
+              "american": 3300,
+              "decimal": 34.0,
+              "ev_pct": -13.79
             },
             "betmgm": {
               "american": 3000,
@@ -355,9 +341,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 7000,
-              "decimal": 71.0,
-              "ev_pct": -11.21
+              "american": 6500,
+              "decimal": 66.0,
+              "ev_pct": -17.46
             },
             "betmgm": {
               "american": 6000,
@@ -395,9 +381,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 6000,
-              "decimal": 61.0,
-              "ev_pct": -37.4
+              "american": 7000,
+              "decimal": 71.0,
+              "ev_pct": -27.14
             },
             "betmgm": {
               "american": 6600,
@@ -405,8 +391,8 @@
               "ev_pct": -31.24
             }
           },
-          "best_book": "betmgm",
-          "best_book_display": "BetMGM"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
           "player": "Memphis Grizzlies",
@@ -455,9 +441,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 30000,
-              "decimal": 301.0,
-              "ev_pct": -53.74
+              "american": 25000,
+              "decimal": 251.0,
+              "ev_pct": -61.43
             },
             "betmgm": {
               "american": 50000,
@@ -475,9 +461,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 150000,
-              "decimal": 1501.0,
-              "ev_pct": -26.48
+              "american": 75000,
+              "decimal": 751.0,
+              "ev_pct": -63.22
             },
             "betmgm": {
               "american": 100000,
@@ -485,8 +471,8 @@
               "ev_pct": -50.97
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Chicago Bulls",
@@ -649,22 +635,10 @@
           "best_book_display": "FanDuel"
         }
       ],
-      "outlier_summary": [
-        {
-          "book": "betmgm",
-          "decimal_odds": 19.0,
-          "american_odds": 1800,
-          "median_odds": 16.0,
-          "median_american": 1500,
-          "deviation_pct": 18.8,
-          "direction": "higher",
-          "player": "Oklahoma City Thunder",
-          "book_display": "BetMGM"
-        }
-      ],
+      "outlier_summary": [],
       "book_vigs": {
-        "FanDuel": 21.0,
-        "BetRivers": 20.5,
+        "FanDuel": 21.7,
+        "BetRivers": 20.1,
         "BetOnline": 10.9,
         "BetMGM": 17.3
       },
