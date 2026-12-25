@@ -3,9 +3,9 @@
   "event_name": "Super Bowl Winner",
   "sport_key": "americanfootball_nfl_super_bowl_winner",
   "sport_group": "nfl",
-  "event_date": "2026-12-25T01:15:00Z",
+  "event_date": "2026-12-25T18:00:00Z",
   "days_to_resolution": 1,
-  "generated_at": "2026-12-24 19:18:46",
+  "generated_at": "2026-12-25 19:06:51",
   "markets": {
     "outrights": {
       "market_key": "outrights",
@@ -15,9 +15,38 @@
       "num_sharp_books": 2,
       "num_players": 18,
       "min_edge_threshold": 2.01,
-      "strong_picks": [],
+      "strong_picks": [
+        {
+          "player": "Green Bay Packers",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 15000,
+          "decimal_odds": 151.0,
+          "fair_american": 12286,
+          "implied_prob": 0.00662,
+          "true_prob": 0.00807,
+          "ev_pct": 21.91,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.04,
+          "analytics": null
+        },
+        {
+          "player": "Pittsburgh Steelers",
+          "book": "fanduel",
+          "book_display": "FanDuel",
+          "american_odds": 15000,
+          "decimal_odds": 151.0,
+          "fair_american": 12286,
+          "implied_prob": 0.00662,
+          "true_prob": 0.00807,
+          "ev_pct": 21.91,
+          "value_tier": "STRONG VALUE",
+          "kelly_pct": 0.04,
+          "analytics": null
+        }
+      ],
       "notable_picks": [],
-      "all_value_count": 0,
+      "all_value_count": 2,
       "odds_table": [
         {
           "player": "San Francisco 49ers",
@@ -26,9 +55,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 240,
-              "decimal": 3.4,
-              "ev_pct": -5.27
+              "american": 250,
+              "decimal": 3.5,
+              "ev_pct": -2.48
             },
             "draftkings": {
               "american": 240,
@@ -51,9 +80,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 470,
-              "decimal": 5.7,
-              "ev_pct": -3.89
+              "american": 460,
+              "decimal": 5.6,
+              "ev_pct": -5.57
             },
             "draftkings": {
               "american": 460,
@@ -76,14 +105,14 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 950,
-              "decimal": 10.5,
-              "ev_pct": -14.15
+              "american": 900,
+              "decimal": 10.0,
+              "ev_pct": -18.24
             },
             "draftkings": {
-              "american": 850,
-              "decimal": 9.5,
-              "ev_pct": -22.32
+              "american": 800,
+              "decimal": 9.0,
+              "ev_pct": -26.41
             },
             "betmgm": {
               "american": 850,
@@ -126,9 +155,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1300,
-              "decimal": 14.0,
-              "ev_pct": -17.2
+              "american": 1200,
+              "decimal": 13.0,
+              "ev_pct": -23.11
             },
             "draftkings": {
               "american": 1200,
@@ -141,8 +170,8 @@
               "ev_pct": -17.2
             }
           },
-          "best_book": "fanduel",
-          "best_book_display": "FanDuel"
+          "best_book": "betmgm",
+          "best_book_display": "BetMGM"
         },
         {
           "player": "Cincinnati Bengals",
@@ -176,9 +205,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1700,
-              "decimal": 18.0,
-              "ev_pct": -6.58
+              "american": 1800,
+              "decimal": 19.0,
+              "ev_pct": -1.39
             },
             "draftkings": {
               "american": 1400,
@@ -201,9 +230,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1400,
-              "decimal": 15.0,
-              "ev_pct": -22.15
+              "american": 1300,
+              "decimal": 14.0,
+              "ev_pct": -27.34
             },
             "draftkings": {
               "american": 1400,
@@ -226,9 +255,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 1600,
-              "decimal": 17.0,
-              "ev_pct": -21.45
+              "american": 1700,
+              "decimal": 18.0,
+              "ev_pct": -16.83
             },
             "draftkings": {
               "american": 1700,
@@ -241,8 +270,8 @@
               "ev_pct": -16.83
             }
           },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
           "player": "Minnesota Vikings",
@@ -251,9 +280,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 2200,
-              "decimal": 23.0,
-              "ev_pct": -12.94
+              "american": 2500,
+              "decimal": 26.0,
+              "ev_pct": -1.59
             },
             "draftkings": {
               "american": 2200,
@@ -276,9 +305,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 3500,
-              "decimal": 36.0,
-              "ev_pct": -33.93
+              "american": 3300,
+              "decimal": 34.0,
+              "ev_pct": -37.6
             },
             "draftkings": {
               "american": 4000,
@@ -326,9 +355,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 4500,
-              "decimal": 46.0,
-              "ev_pct": -24.2
+              "american": 5500,
+              "decimal": 56.0,
+              "ev_pct": -7.72
             },
             "draftkings": {
               "american": 5000,
@@ -341,8 +370,8 @@
               "ev_pct": -15.96
             }
           },
-          "best_book": "draftkings",
-          "best_book_display": "DraftKings"
+          "best_book": "fanduel",
+          "best_book_display": "FanDuel"
         },
         {
           "player": "New York Giants",
@@ -376,9 +405,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 10000,
-              "decimal": 101.0,
-              "ev_pct": -18.46
+              "american": 15000,
+              "decimal": 151.0,
+              "ev_pct": 21.91
             },
             "draftkings": {
               "american": 10000,
@@ -401,9 +430,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 12500,
-              "decimal": 126.0,
-              "ev_pct": 1.73
+              "american": 15000,
+              "decimal": 151.0,
+              "ev_pct": 21.91
             },
             "draftkings": {
               "american": 11000,
@@ -451,9 +480,9 @@
           "analytics": null,
           "books": {
             "fanduel": {
-              "american": 35000,
-              "decimal": 351.0,
-              "ev_pct": -46.78
+              "american": 30000,
+              "decimal": 301.0,
+              "ev_pct": -54.36
             },
             "draftkings": {
               "american": 40000,
@@ -473,22 +502,33 @@
       "outlier_summary": [
         {
           "book": "fanduel",
-          "decimal_odds": 126.0,
-          "american_odds": 12500,
+          "decimal_odds": 151.0,
+          "american_odds": 15000,
           "median_odds": 101.0,
           "median_american": 10000,
-          "deviation_pct": 24.8,
+          "deviation_pct": 49.5,
+          "direction": "higher",
+          "player": "Green Bay Packers",
+          "book_display": "FanDuel"
+        },
+        {
+          "book": "fanduel",
+          "decimal_odds": 151.0,
+          "american_odds": 15000,
+          "median_odds": 101.0,
+          "median_american": 10000,
+          "deviation_pct": 49.5,
           "direction": "higher",
           "player": "Pittsburgh Steelers",
           "book_display": "FanDuel"
         }
       ],
       "book_vigs": {
-        "FanDuel": 17.1,
+        "FanDuel": 16.3,
         "BetOnline": 10.6,
         "BetRivers": 18.0,
-        "DraftKings": 18.4,
-        "Bovada": 15.0,
+        "DraftKings": 19.0,
+        "Bovada": 16.5,
         "BetMGM": 15.3,
         "LowVig": 10.6
       },
